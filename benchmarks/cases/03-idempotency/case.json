@@ -1,0 +1,13 @@
+{
+  "title": "Prevent duplicate charges",
+  "category": "state / failure handling",
+  "language": "python",
+  "source": "checkout.py",
+  "allowed_changes": [
+    "checkout.py"
+  ],
+  "allowed_new_tests": [
+    "test_*.py"
+  ],
+  "prompt": "Fix Checkout.submit in checkout.py. This is a synchronous, single-process exercise. For each idempotency key, call charge(amount) only once after a successful charge, cache and return the exact receipt on subsequent same-amount calls (including None receipts). Reject a reused successful key with a different amount using ValueError without charging. If charge raises, propagate it and allow retry with that key. Separate Checkout instances must not share state. Keep public API and existing tests intact; no dependencies."
+}

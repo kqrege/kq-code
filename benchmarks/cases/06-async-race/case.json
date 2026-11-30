@@ -1,0 +1,13 @@
+{
+  "title": "Latest search wins",
+  "category": "JavaScript / async race",
+  "language": "node",
+  "source": "search.mjs",
+  "allowed_changes": [
+    "search.mjs"
+  ],
+  "allowed_new_tests": [
+    "*.test.mjs"
+  ],
+  "prompt": "Fix SearchState.search in search.mjs. Multiple requests can overlap. Only the most recently started request may update results, error or busy. While latest is pending, busy stays true even if an older request settles. Latest success clears the error and stores results; latest failure stores the Error without clearing prior results. Each search Promise resolves to its own data on success or rejects its own error on failure, even when obsolete. Keep constructor, method, properties, existing tests and fetcher contract; no dependencies."
+}

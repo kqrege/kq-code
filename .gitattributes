@@ -1,0 +1,5 @@
+skills/kq-*/SKILL.md text eol=lf
+skills/kq-*/agents/openai.yaml text eol=lf
+benchmarks/bench.py text eol=lf
+benchmarks/baselines/*.md text eol=lf
+benchmarks/cases/** text eol=lf

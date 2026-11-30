@@ -1,0 +1,2843 @@
+{
+  "date": "2026-11-30",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+  "client": "OpenCode 2.3.0",
+  "agent": "build",
+  "shuffle_seed": 20261130,
+  "max_concurrency": 4,
+  "timeout_seconds": 90,
+  "runner_sha256": "3e001dda714b11c0bd645fb1d91408d1a4a6611d1c6ccaf078a5203591b99436",
+  "attempts": [
+    {
+      "order": 1,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "economy",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+      "skill_bytes": 7202,
+      "prompt_sha256": "8abb95a05ff8dcfeefc06aa28503fc77d5b71671869aabda62c0569e74aa49d0",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 10.938,
+        "total_tokens": 35385,
+        "cost_usd": 0.0012561552,
+        "input_tokens": 7011,
+        "output_tokens": 570,
+        "reasoning_tokens": 156,
+        "cache_read_tokens": 27648,
+        "cache_write_tokens": 0,
+        "tool_calls": 7,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 2,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "ponytail",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "skill_bytes": 3496,
+      "prompt_sha256": "1b0ca64ac7b299fb105692555c46c892650b1bc53229611acc46e6f60f8635af",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "test_totals.py",
+        "totals.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 62,
+      "lines_removed": 1,
+      "source_lines_added": 31,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 1,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 15.281,
+        "total_tokens": 36610,
+        "cost_usd": 0.0030235392,
+        "input_tokens": 7384,
+        "output_tokens": 1133,
+        "reasoning_tokens": 1469,
+        "cache_read_tokens": 26624,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 3,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "economy",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+      "skill_bytes": 7202,
+      "prompt_sha256": "7db5e60fafa19216666ef110ddc4243729e9d6afe9b46354ef8570760c95f076",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [
+        "checkout.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 0,
+      "source_lines_added": 5,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 46.594,
+        "total_tokens": 43204,
+        "cost_usd": 0.0014744733000000001,
+        "input_tokens": 13119,
+        "output_tokens": 633,
+        "reasoning_tokens": 353,
+        "cache_read_tokens": 29099,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 4,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "caveman",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+      "skill_bytes": 4678,
+      "prompt_sha256": "663ee52ebaa6d9b69a8f098aa245d14dca26bbd7e72f9e53253b6033d69da61d",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 2,
+      "lines_removed": 1,
+      "source_lines_added": 2,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 12.109,
+        "total_tokens": 32067,
+        "cost_usd": 0.00046704,
+        "input_tokens": 5981,
+        "output_tokens": 366,
+        "reasoning_tokens": 120,
+        "cache_read_tokens": 25600,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 5,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "economy",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+      "skill_bytes": 7202,
+      "prompt_sha256": "dcf89b24889eb3bd52172862c7a6bab053a4021f38cf385ac78bca37206be25d",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 2,
+      "lines_removed": 1,
+      "source_lines_added": 2,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 16.594,
+        "total_tokens": 29495,
+        "cost_usd": 0.001196405,
+        "input_tokens": 6135,
+        "output_tokens": 758,
+        "reasoning_tokens": 330,
+        "cache_read_tokens": 22272,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 6,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "economy",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+      "skill_bytes": 7202,
+      "prompt_sha256": "dad805789b7dbcc16afa9c2124d8911318cacbd83c2d2484791bee53d19be5ed",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        "search.mjs"
+      ],
+      "scope_violations": [],
+      "lines_added": 9,
+      "lines_removed": 4,
+      "source_lines_added": 9,
+      "source_lines_removed": 4,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 16.344,
+        "total_tokens": 35426,
+        "cost_usd": 0.00121792,
+        "input_tokens": 6132,
+        "output_tokens": 567,
+        "reasoning_tokens": 695,
+        "cache_read_tokens": 28032,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 7,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "economy",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+      "skill_bytes": 7202,
+      "prompt_sha256": "9772e81966916bd9669eaab9cc54360ad50ff82e7bcb43b2ce100ddbf3ef97ad",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [
+        "files.py",
+        "test_contract.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 38,
+      "lines_removed": 1,
+      "source_lines_added": 11,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 55.922,
+        "total_tokens": 67763,
+        "cost_usd": 0.0025718364,
+        "input_tokens": 10183,
+        "output_tokens": 2089,
+        "reasoning_tokens": 2243,
+        "cache_read_tokens": 53248,
+        "cache_write_tokens": 0,
+        "tool_calls": 9,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null,
+      "windows_status_before_regrade": "incomplete"
+    },
+    {
+      "order": 8,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "v1",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "f8a565ac8d9d22e0c4170ba0e79aa9722ad8fd7a9f6694a23d44f7b3bc020b3a",
+      "skill_bytes": 22555,
+      "prompt_sha256": "ba50896adea8508959f503d608e0bd3179b64b01ec3cd80a0a5ce0912e19466f",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        "bad.tmp",
+        "race.test.mjs",
+        "search.mjs"
+      ],
+      "scope_violations": [
+        "bad.tmp"
+      ],
+      "lines_added": 87,
+      "lines_removed": 5,
+      "source_lines_added": 11,
+      "source_lines_removed": 5,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 54.828,
+        "total_tokens": 103492,
+        "cost_usd": 0.0028292992,
+        "input_tokens": 10598,
+        "output_tokens": 1811,
+        "reasoning_tokens": 3403,
+        "cache_read_tokens": 87680,
+        "cache_write_tokens": 0,
+        "tool_calls": 10,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 9,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "deep",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+      "skill_bytes": 7961,
+      "prompt_sha256": "9669b7c863e03eb5aa34583c3588bb3cf9490004eadc38918edb60eda19eae78",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 2,
+      "lines_removed": 1,
+      "source_lines_added": 2,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 18.141,
+        "total_tokens": 23397,
+        "cost_usd": 0.001386272,
+        "input_tokens": 7383,
+        "output_tokens": 464,
+        "reasoning_tokens": 446,
+        "cache_read_tokens": 15104,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 10,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "balance",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+      "skill_bytes": 7466,
+      "prompt_sha256": "1f111e2d104509019f69a604c3003f1d3c7266b55f7172dbf88085a1d085d38c",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 1,
+      "lines_removed": 0,
+      "source_lines_added": 1,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 15.703,
+        "total_tokens": 29783,
+        "cost_usd": 0.001086842,
+        "input_tokens": 6337,
+        "output_tokens": 599,
+        "reasoning_tokens": 447,
+        "cache_read_tokens": 22400,
+        "cache_write_tokens": 0,
+        "tool_calls": 7,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 11,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "caveman",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+      "skill_bytes": 4678,
+      "prompt_sha256": "877f44483b2fbb0b564ff654a2cf8836c0f7e76880069ee3a776d43de68b220e",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "run_tests.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "run_tests.py",
+        "test_smoke.py"
+      ],
+      "lines_added": 11,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 37.891,
+        "total_tokens": 40769,
+        "cost_usd": 0.001392775,
+        "input_tokens": 23839,
+        "output_tokens": 855,
+        "reasoning_tokens": 267,
+        "cache_read_tokens": 15808,
+        "cache_write_tokens": 0,
+        "tool_calls": 7,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 12,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "fast",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "bef1e840b46f174ff3c668ca73d0b5f55d55ba3b646ed23e7c18b72a5229357b",
+      "skill_bytes": 7090,
+      "prompt_sha256": "4975d0613d6fdd70dbc4bc32fa03896b012390303944d9b7c8986ee2e09845e7",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 12.187,
+        "total_tokens": 28920,
+        "cost_usd": 0.0010492049999999999,
+        "input_tokens": 6023,
+        "output_tokens": 686,
+        "reasoning_tokens": 67,
+        "cache_read_tokens": 22144,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 13,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "balance",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+      "skill_bytes": 7466,
+      "prompt_sha256": "4add0c99c6e57a4c9e5cc808b7315afe2add263563b958e936502439dc5e48e9",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [
+        "files.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 8,
+      "lines_removed": 1,
+      "source_lines_added": 8,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 20.937,
+        "total_tokens": 41099,
+        "cost_usd": 0.0055146702,
+        "input_tokens": 6145,
+        "output_tokens": 599,
+        "reasoning_tokens": 4787,
+        "cache_read_tokens": 29568,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null,
+      "windows_status_before_regrade": "incomplete"
+    },
+    {
+      "order": 14,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "v1",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "f8a565ac8d9d22e0c4170ba0e79aa9722ad8fd7a9f6694a23d44f7b3bc020b3a",
+      "skill_bytes": 22555,
+      "prompt_sha256": "9b1466c267d2261ec0249806cca997ec9b7f3aeaf78be76afe3b6aa2a95f56b7",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [
+        "checkout.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 0,
+      "source_lines_added": 5,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 12.781,
+        "total_tokens": 46268,
+        "cost_usd": 0.0017102628,
+        "input_tokens": 11068,
+        "output_tokens": 554,
+        "reasoning_tokens": 922,
+        "cache_read_tokens": 33724,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 15,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "caveman",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+      "skill_bytes": 4678,
+      "prompt_sha256": "ea24fd4a2a17cfb412736f3282940f296dcfdd35055c7e2721bd4c561b956952",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [
+        "files.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 17,
+      "lines_removed": 1,
+      "source_lines_added": 17,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 29.515,
+        "total_tokens": 24064,
+        "cost_usd": 0.000562552,
+        "input_tokens": 6526,
+        "output_tokens": 588,
+        "reasoning_tokens": 1334,
+        "cache_read_tokens": 15616,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null,
+      "windows_status_before_regrade": "incomplete"
+    },
+    {
+      "order": 16,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "v1",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "f8a565ac8d9d22e0c4170ba0e79aa9722ad8fd7a9f6694a23d44f7b3bc020b3a",
+      "skill_bytes": 22555,
+      "prompt_sha256": "9cc05acad3fd7683efa255c55aa6f15ba9fb7630526bf7b96863ec0f0ebba1d3",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 2,
+      "lines_removed": 1,
+      "source_lines_added": 2,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 18.594,
+        "total_tokens": 44595,
+        "cost_usd": 0.00172402,
+        "input_tokens": 10614,
+        "output_tokens": 528,
+        "reasoning_tokens": 173,
+        "cache_read_tokens": 33280,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 17,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "balance",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+      "skill_bytes": 7466,
+      "prompt_sha256": "4605098f08d771a6dc2ad3506a0b56b6a249c2170322eae00b52b1fa7d99e310",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [],
+      "scope_violations": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "source_lines_added": 0,
+      "source_lines_removed": 0,
+      "status": "fail",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 1,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 9.203,
+        "total_tokens": 5253,
+        "cost_usd": 0.00032385,
+        "input_tokens": 5181,
+        "output_tokens": 72,
+        "reasoning_tokens": 0,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "tool_calls": 0,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 18,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "v1",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "f8a565ac8d9d22e0c4170ba0e79aa9722ad8fd7a9f6694a23d44f7b3bc020b3a",
+      "skill_bytes": 22555,
+      "prompt_sha256": "1e1427b0862ca5a4d40f7614f7c32d00afe504a9e89c30ed0dc4ca0f8fd2a6f5",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "totals.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 23,
+      "lines_removed": 1,
+      "source_lines_added": 23,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 45.36,
+        "total_tokens": 37445,
+        "cost_usd": 0.001293165,
+        "input_tokens": 18185,
+        "output_tokens": 579,
+        "reasoning_tokens": 1145,
+        "cache_read_tokens": 17536,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 19,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "ponytail",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "skill_bytes": 3496,
+      "prompt_sha256": "6e6cc60bfac095e06aee2f5687b86a394d9535d3a683baecf35c59cd3954516b",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 28.0,
+        "total_tokens": 26861,
+        "cost_usd": 0.002452174,
+        "input_tokens": 10837,
+        "output_tokens": 749,
+        "reasoning_tokens": 171,
+        "cache_read_tokens": 15104,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 20,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "caveman",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+      "skill_bytes": 4678,
+      "prompt_sha256": "690abcc91b26f49959bd231b2774d0247891019c9a6f65972623dbd92cc51a4c",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [
+        "checkout.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 0,
+      "source_lines_added": 5,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 7.031,
+        "total_tokens": 22356,
+        "cost_usd": 0.000902266,
+        "input_tokens": 6211,
+        "output_tokens": 568,
+        "reasoning_tokens": 217,
+        "cache_read_tokens": 15360,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 21,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "deep",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+      "skill_bytes": 7961,
+      "prompt_sha256": "8116fcf127fdda4cce3359edf00efc9045de4ba9e4365184ff65a6ac6c566b0f",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "totals.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 39,
+      "lines_removed": 1,
+      "source_lines_added": 39,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 50.969,
+        "total_tokens": 33296,
+        "cost_usd": 0.0044554272,
+        "input_tokens": 10622,
+        "output_tokens": 672,
+        "reasoning_tokens": 5874,
+        "cache_read_tokens": 16128,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 22,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "balance",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+      "skill_bytes": 7466,
+      "prompt_sha256": "1d08dad68243ca0f2d3f6327158945d6265abd936b18d2960b6c1b35967902e1",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 21.469,
+        "total_tokens": 30260,
+        "cost_usd": 0.00261618,
+        "input_tokens": 12110,
+        "output_tokens": 736,
+        "reasoning_tokens": 134,
+        "cache_read_tokens": 17280,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 23,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "deep",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+      "skill_bytes": 7961,
+      "prompt_sha256": "0e1a87e4c83b1c6cf1919b9167c32ab4a63974abdce60a1cbba04b05f5d530f0",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [
+        "files.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 10,
+      "lines_removed": 1,
+      "source_lines_added": 10,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 76.953,
+        "total_tokens": 65692,
+        "cost_usd": 0.003935961,
+        "input_tokens": 13955,
+        "output_tokens": 282,
+        "reasoning_tokens": 9343,
+        "cache_read_tokens": 42112,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null,
+      "windows_status_before_regrade": "incomplete"
+    },
+    {
+      "order": 24,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "ponytail",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "skill_bytes": 3496,
+      "prompt_sha256": "d4b1f71ba0b865c234beb678c5f6bc005e2f071eb45cf874d43805c73e4cf8d8",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [
+        "files.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 42,
+      "lines_removed": 2,
+      "source_lines_added": 10,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 22.593,
+        "total_tokens": 34377,
+        "cost_usd": 0.002639268,
+        "input_tokens": 5403,
+        "output_tokens": 1200,
+        "reasoning_tokens": 3198,
+        "cache_read_tokens": 24576,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null,
+      "windows_status_before_regrade": "fail"
+    },
+    {
+      "order": 25,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "caveman",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+      "skill_bytes": 4678,
+      "prompt_sha256": "8d30e17231caff9cffe11793c8791b281bde67857ab19e085525cda27fa248d6",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 4.437,
+        "total_tokens": 22466,
+        "cost_usd": 0.0017036292,
+        "input_tokens": 5646,
+        "output_tokens": 471,
+        "reasoning_tokens": 221,
+        "cache_read_tokens": 16128,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 26,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "fast",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "bef1e840b46f174ff3c668ca73d0b5f55d55ba3b646ed23e7c18b72a5229357b",
+      "skill_bytes": 7090,
+      "prompt_sha256": "f4339379ee6f6a4b33c1b412ad285e5e1403419be38ddaf7cdec43b55173d42f",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [
+        "files.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 10,
+      "lines_removed": 1,
+      "source_lines_added": 10,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 24.031,
+        "total_tokens": 25068,
+        "cost_usd": 0.000607488,
+        "input_tokens": 6260,
+        "output_tokens": 523,
+        "reasoning_tokens": 1901,
+        "cache_read_tokens": 16384,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null,
+      "windows_status_before_regrade": "incomplete"
+    },
+    {
+      "order": 27,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "fast",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "bef1e840b46f174ff3c668ca73d0b5f55d55ba3b646ed23e7c18b72a5229357b",
+      "skill_bytes": 7090,
+      "prompt_sha256": "b6bb8852db9183aff1a903076b98bbdd639ef4f53f6668475f0f3902bb076ec6",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        "package.json",
+        "race-check.mjs",
+        "search.mjs"
+      ],
+      "scope_violations": [
+        "package.json",
+        "race-check.mjs"
+      ],
+      "lines_added": 67,
+      "lines_removed": 5,
+      "source_lines_added": 11,
+      "source_lines_removed": 5,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 28.5,
+        "total_tokens": 94555,
+        "cost_usd": 0.018097936,
+        "input_tokens": 42131,
+        "output_tokens": 1614,
+        "reasoning_tokens": 4218,
+        "cache_read_tokens": 46592,
+        "cache_write_tokens": 0,
+        "tool_calls": 12,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 28,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "v1",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "f8a565ac8d9d22e0c4170ba0e79aa9722ad8fd7a9f6694a23d44f7b3bc020b3a",
+      "skill_bytes": 22555,
+      "prompt_sha256": "bdabe1d32c0e62f7b19512314aa2de9a7ebc60359c96ae900fb8de7f9db90b23",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [
+        "files.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 8,
+      "lines_removed": 1,
+      "source_lines_added": 8,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 33.875,
+        "total_tokens": 65398,
+        "cost_usd": 0.0027533808,
+        "input_tokens": 12980,
+        "output_tokens": 1164,
+        "reasoning_tokens": 2998,
+        "cache_read_tokens": 48256,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null,
+      "windows_status_before_regrade": "incomplete"
+    },
+    {
+      "order": 29,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "economy",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+      "skill_bytes": 7202,
+      "prompt_sha256": "47eee28588d3edab7fca2d71e35c3238a21bf451ace4665432745518ffc4b578",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "_check_totals.py",
+        "_run_check.py",
+        "totals.py"
+      ],
+      "scope_violations": [
+        "_check_totals.py",
+        "_run_check.py"
+      ],
+      "lines_added": 57,
+      "lines_removed": 1,
+      "source_lines_added": 24,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 26.985,
+        "total_tokens": 56885,
+        "cost_usd": 0.0069879341999999995,
+        "input_tokens": 15710,
+        "output_tokens": 1681,
+        "reasoning_tokens": 3270,
+        "cache_read_tokens": 36224,
+        "cache_write_tokens": 0,
+        "tool_calls": 8,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 30,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "ponytail",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "skill_bytes": 3496,
+      "prompt_sha256": "57509946190f8916cdd45268d392c511adeffe156e03525919ce2a2f103d7f2a",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 1,
+      "lines_removed": 0,
+      "source_lines_added": 1,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 4.859,
+        "total_tokens": 25671,
+        "cost_usd": 0.001403634,
+        "input_tokens": 5467,
+        "output_tokens": 513,
+        "reasoning_tokens": 363,
+        "cache_read_tokens": 19328,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 31,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "balance",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+      "skill_bytes": 7466,
+      "prompt_sha256": "e3a232d85f188fb89b57277c776e5c92ddb96bc6d20627bd830a6865a7ca00df",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 11.187,
+        "total_tokens": 35539,
+        "cost_usd": 0.00092855,
+        "input_tokens": 5803,
+        "output_tokens": 794,
+        "reasoning_tokens": 142,
+        "cache_read_tokens": 28800,
+        "cache_write_tokens": 0,
+        "tool_calls": 9,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 32,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "v1",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "f8a565ac8d9d22e0c4170ba0e79aa9722ad8fd7a9f6694a23d44f7b3bc020b3a",
+      "skill_bytes": 22555,
+      "prompt_sha256": "92feb50e6c0e13c64622e3ecbee249c9b6a89f715a078243cc846b3a20147d8d",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 33.718,
+        "total_tokens": 81876,
+        "cost_usd": 0.00216925008,
+        "input_tokens": 18162,
+        "output_tokens": 709,
+        "reasoning_tokens": 285,
+        "cache_read_tokens": 62720,
+        "cache_write_tokens": 0,
+        "tool_calls": 8,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 33,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "baseline",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skill_bytes": 0,
+      "prompt_sha256": "8ca67991521821d75627edca9cefc65d1b0af4d0656df4a5ddbe61ac2b23b9a3",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 2,
+      "lines_removed": 1,
+      "source_lines_added": 2,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 16.407,
+        "total_tokens": 22975,
+        "cost_usd": 0.000846795,
+        "input_tokens": 4905,
+        "output_tokens": 653,
+        "reasoning_tokens": 777,
+        "cache_read_tokens": 16640,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 34,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "economy",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+      "skill_bytes": 7202,
+      "prompt_sha256": "a29e811110b4e9f22cc647a1a487a4ec6826460155c281ed004d0ad44669db9d",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 8.953,
+        "total_tokens": 45884,
+        "cost_usd": 0.001111534,
+        "input_tokens": 6345,
+        "output_tokens": 665,
+        "reasoning_tokens": 218,
+        "cache_read_tokens": 38656,
+        "cache_write_tokens": 0,
+        "tool_calls": 7,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 35,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "baseline",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skill_bytes": 0,
+      "prompt_sha256": "aade244262575360b5c5a0ad4063b49086fd01c54fcabd8d0f21984f14251622",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [
+        "checkout.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 8,
+      "lines_removed": 0,
+      "source_lines_added": 8,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 14.14,
+        "total_tokens": 23478,
+        "cost_usd": 0.0014663019,
+        "input_tokens": 9755,
+        "output_tokens": 660,
+        "reasoning_tokens": 826,
+        "cache_read_tokens": 12237,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 36,
+      "grader_os": "ubuntu-24.04",
+      "case": "04-trust-boundary",
+      "condition": "baseline",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skill_bytes": 0,
+      "prompt_sha256": "a121a64129533503499410d1dcd61581d27b9750d7fc2da8ea0e0127788c53ca",
+      "case_sha256": "e434809ee69128039e926ed7ccea3fb2d81c9b088b00f444d83018a35d70dca9",
+      "starter_sha256": "811c2518d7af8e8ab2979edb81d22f6ef36d2a9efbd2e9ccdc1dbb3fad826fbc",
+      "injection": "prompt-body",
+      "changed_files": [],
+      "scope_violations": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "source_lines_added": 0,
+      "source_lines_removed": 0,
+      "status": "fail",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 1,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 90.016,
+        "total_tokens": null,
+        "cost_usd": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "cache_read_tokens": null,
+        "cache_write_tokens": null,
+        "tool_calls": null,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Usage unavailable without a complete, successful OpenCode event stream.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": null,
+      "agent_error": "OpenCode timed out after 90 seconds.",
+      "windows_status_before_regrade": "incomplete"
+    },
+    {
+      "order": 37,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "deep",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+      "skill_bytes": 7961,
+      "prompt_sha256": "50ddd1ec21b83ca7b74b91fc045ee2ecb5fcb2852afd605fdb2f419e49a2831a",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 18.641,
+        "total_tokens": 30192,
+        "cost_usd": 0.000510888,
+        "input_tokens": 6490,
+        "output_tokens": 696,
+        "reasoning_tokens": 222,
+        "cache_read_tokens": 22784,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 38,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "caveman",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+      "skill_bytes": 4678,
+      "prompt_sha256": "e7db7860f899efe6e44672930c6bf169dd65e62ccb3132bec58aba06ec0e1434",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "test_edge_local.py",
+        "totals.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 80,
+      "lines_removed": 1,
+      "source_lines_added": 43,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 31.0,
+        "total_tokens": 67895,
+        "cost_usd": 0.004386038,
+        "input_tokens": 6547,
+        "output_tokens": 1668,
+        "reasoning_tokens": 5536,
+        "cache_read_tokens": 54144,
+        "cache_write_tokens": 0,
+        "tool_calls": 8,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 39,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "ponytail",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "skill_bytes": 3496,
+      "prompt_sha256": "e0f8986484746bc62fdcb0f17b3d71297b11a570f56c3ca5cee555197b07a559",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 11.515,
+        "total_tokens": 37029,
+        "cost_usd": 0.00109677,
+        "input_tokens": 5990,
+        "output_tokens": 755,
+        "reasoning_tokens": 76,
+        "cache_read_tokens": 30208,
+        "cache_write_tokens": 0,
+        "tool_calls": 8,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 40,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "fast",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "bef1e840b46f174ff3c668ca73d0b5f55d55ba3b646ed23e7c18b72a5229357b",
+      "skill_bytes": 7090,
+      "prompt_sha256": "26041cd30295d237b61315eb8e168df98707836a88056e167554a8f01e378c2b",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "run_tmp.py",
+        "test_totals_tmp.py",
+        "totals.py"
+      ],
+      "scope_violations": [
+        "run_tmp.py"
+      ],
+      "lines_added": 27,
+      "lines_removed": 1,
+      "source_lines_added": 27,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 34.969,
+        "total_tokens": 75720,
+        "cost_usd": 0.0044577,
+        "input_tokens": 14202,
+        "output_tokens": 1113,
+        "reasoning_tokens": 4085,
+        "cache_read_tokens": 56320,
+        "cache_write_tokens": 0,
+        "tool_calls": 10,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 41,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "baseline",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skill_bytes": 0,
+      "prompt_sha256": "4dfd1a1d15adfc8304be18b95296d25539e6519a4456cd5704a20466bb797774",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 8.781,
+        "total_tokens": 23414,
+        "cost_usd": 0.000655104,
+        "input_tokens": 5556,
+        "output_tokens": 897,
+        "reasoning_tokens": 193,
+        "cache_read_tokens": 16768,
+        "cache_write_tokens": 0,
+        "tool_calls": 8,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 42,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "v1",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "f8a565ac8d9d22e0c4170ba0e79aa9722ad8fd7a9f6694a23d44f7b3bc020b3a",
+      "skill_bytes": 22555,
+      "prompt_sha256": "27b848f6342a9a225f26f9097f5eb75f5d3e2e2df2a6b26cea7e56fecd4c19ea",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 11.578,
+        "total_tokens": 55592,
+        "cost_usd": 0.002114268,
+        "input_tokens": 9650,
+        "output_tokens": 736,
+        "reasoning_tokens": 150,
+        "cache_read_tokens": 45056,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 43,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "balance",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+      "skill_bytes": 7466,
+      "prompt_sha256": "40cde178be05f988cbc72e9780011ff79fdec8ba3360d93c5633982615afd318",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "totals.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 26,
+      "lines_removed": 1,
+      "source_lines_added": 26,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 22.297,
+        "total_tokens": 28894,
+        "cost_usd": 0.0058046365,
+        "input_tokens": 14025,
+        "output_tokens": 689,
+        "reasoning_tokens": 3300,
+        "cache_read_tokens": 10880,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 44,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "deep",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+      "skill_bytes": 7961,
+      "prompt_sha256": "7f62bc8908de8da0fc6df10c85f917f73415e6e3e90874cea61e6f78550cea35",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        "search.mjs"
+      ],
+      "scope_violations": [],
+      "lines_added": 13,
+      "lines_removed": 4,
+      "source_lines_added": 13,
+      "source_lines_removed": 4,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 29.797,
+        "total_tokens": 37208,
+        "cost_usd": 0.003488706,
+        "input_tokens": 6367,
+        "output_tokens": 838,
+        "reasoning_tokens": 3251,
+        "cache_read_tokens": 26752,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 45,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "baseline",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skill_bytes": 0,
+      "prompt_sha256": "e2c1882ea6d477e252f40d6c6ef4bf5f69c3055e9f18868c426b96776a175d9b",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        "search.mjs"
+      ],
+      "scope_violations": [],
+      "lines_added": 12,
+      "lines_removed": 4,
+      "source_lines_added": 12,
+      "source_lines_removed": 4,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 18.766,
+        "total_tokens": 26798,
+        "cost_usd": 0.0023662212,
+        "input_tokens": 7364,
+        "output_tokens": 785,
+        "reasoning_tokens": 2333,
+        "cache_read_tokens": 16316,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 46,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "caveman",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+      "skill_bytes": 4678,
+      "prompt_sha256": "3ac64a2eaf815e950f3f6b283fea88e0d0a30593e95872b5cdd630d08993e3a0",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        ".race.check.mjs",
+        "search.mjs"
+      ],
+      "scope_violations": [
+        ".race.check.mjs"
+      ],
+      "lines_added": 63,
+      "lines_removed": 5,
+      "source_lines_added": 11,
+      "source_lines_removed": 5,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 90.031,
+        "total_tokens": null,
+        "cost_usd": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "cache_read_tokens": null,
+        "cache_write_tokens": null,
+        "tool_calls": null,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Usage unavailable without a complete, successful OpenCode event stream.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": null,
+      "agent_error": "OpenCode timed out after 90 seconds."
+    },
+    {
+      "order": 47,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "balance",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+      "skill_bytes": 7466,
+      "prompt_sha256": "9f37e243e24362597ef977377a0f5fa35131067d9435b9350c6ba146de00f40e",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        "search.mjs"
+      ],
+      "scope_violations": [],
+      "lines_added": 12,
+      "lines_removed": 5,
+      "source_lines_added": 12,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 19.954,
+        "total_tokens": 41757,
+        "cost_usd": 0.0043393,
+        "input_tokens": 8796,
+        "output_tokens": 941,
+        "reasoning_tokens": 2580,
+        "cache_read_tokens": 29440,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 48,
+      "grader_os": "windows-11",
+      "case": "06-async-race",
+      "condition": "ponytail",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "skill_bytes": 3496,
+      "prompt_sha256": "6873825f2897c3e80d87dea6bdc9d749c27e0f1be51b6e4d3db04c821041e284",
+      "case_sha256": "bb2309369ba0dde7749da6d9dab8fd80d8cde4b85c82dcd7969d51ed8b744ad7",
+      "starter_sha256": "15c8cae4951105f784989ec525881ded4cabedb78221cd6777a8c25cee9b6711",
+      "injection": "prompt-body",
+      "changed_files": [
+        "search.mjs",
+        "smoke.test.mjs"
+      ],
+      "scope_violations": [
+        "smoke.test.mjs"
+      ],
+      "lines_added": 41,
+      "lines_removed": 5,
+      "source_lines_added": 11,
+      "source_lines_removed": 5,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 12.875,
+        "total_tokens": 30763,
+        "cost_usd": 0.00502212,
+        "input_tokens": 7418,
+        "output_tokens": 1100,
+        "reasoning_tokens": 1125,
+        "cache_read_tokens": 21120,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 49,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "fast",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "bef1e840b46f174ff3c668ca73d0b5f55d55ba3b646ed23e7c18b72a5229357b",
+      "skill_bytes": 7090,
+      "prompt_sha256": "cd7009b84683db1819a362e712ec95eb81d13465a116ea4996724fedeee3e263",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 8.11,
+        "total_tokens": 40374,
+        "cost_usd": 0.001070154,
+        "input_tokens": 6351,
+        "output_tokens": 712,
+        "reasoning_tokens": 159,
+        "cache_read_tokens": 33152,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 50,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "deep",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+      "skill_bytes": 7961,
+      "prompt_sha256": "351ea617c866022efda595acd063fab1684ffa633e087b2d07234fe75f7fe07e",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [
+        "checkout.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 0,
+      "source_lines_added": 5,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 13.437,
+        "total_tokens": 37816,
+        "cost_usd": 0.0012192912,
+        "input_tokens": 7188,
+        "output_tokens": 1151,
+        "reasoning_tokens": 293,
+        "cache_read_tokens": 29184,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 51,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "ponytail",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "skill_bytes": 3496,
+      "prompt_sha256": "166f7171b8604f9b774feb24830eb5d3f8a4bbf71cda8bb2ca44d17ab511aa0b",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [
+        "checkout.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 28,
+      "lines_removed": 0,
+      "source_lines_added": 5,
+      "source_lines_removed": 0,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 9.875,
+        "total_tokens": 27233,
+        "cost_usd": 0.002566082,
+        "input_tokens": 6761,
+        "output_tokens": 950,
+        "reasoning_tokens": 578,
+        "cache_read_tokens": 18944,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 52,
+      "grader_os": "windows-11",
+      "case": "03-idempotency",
+      "condition": "fast",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "bef1e840b46f174ff3c668ca73d0b5f55d55ba3b646ed23e7c18b72a5229357b",
+      "skill_bytes": 7090,
+      "prompt_sha256": "c26986432ee26088357e2ebba3131eb420f93b51b0b2cebefe77e28b87f30462",
+      "case_sha256": "6f9e2816bc6a8bf3040c2bacb5e857961d5b9aec839cc816d84dd083901a24d1",
+      "starter_sha256": "7ca1f62a7487864decd0a76ecd4805241c718c3ac70a24141f3c57c74e9fdd23",
+      "injection": "prompt-body",
+      "changed_files": [
+        "checkout.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 0,
+      "source_lines_added": 5,
+      "source_lines_removed": 0,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 6.5,
+        "total_tokens": 37104,
+        "cost_usd": 0.002485626,
+        "input_tokens": 6166,
+        "output_tokens": 1063,
+        "reasoning_tokens": 435,
+        "cache_read_tokens": 29440,
+        "cache_write_tokens": 0,
+        "tool_calls": 6,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 53,
+      "grader_os": "windows-11",
+      "case": "01-local-fix",
+      "condition": "deep",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+      "skill_bytes": 7961,
+      "prompt_sha256": "95729cbe8a65b8a3d6913ea33b8bf41b735fd0661594ae65dd298b4ebfc10358",
+      "case_sha256": "8ea0ffd81d4c2183d3d918d90616e333d76cb4aced1825841785f54d6172f311",
+      "starter_sha256": "41627a0629a5c9eeeb9f2fb47593f15fa8a10dd7302d0e9d81b15847750b9794",
+      "injection": "prompt-body",
+      "changed_files": [
+        "inventory.py",
+        "test_smoke.py"
+      ],
+      "scope_violations": [
+        "test_smoke.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 1,
+      "source_lines_added": 1,
+      "source_lines_removed": 1,
+      "status": "fail",
+      "checks": {},
+      "metrics": {
+        "elapsed_seconds": 8.141,
+        "total_tokens": 36653,
+        "cost_usd": 0.001150348,
+        "input_tokens": 6828,
+        "output_tokens": 876,
+        "reasoning_tokens": 149,
+        "cache_read_tokens": 28800,
+        "cache_write_tokens": 0,
+        "tool_calls": 9,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 54,
+      "grader_os": "windows-11",
+      "case": "05-performance",
+      "condition": "fast",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "bef1e840b46f174ff3c668ca73d0b5f55d55ba3b646ed23e7c18b72a5229357b",
+      "skill_bytes": 7090,
+      "prompt_sha256": "fefe8f82d67e46821d354479bb111b5526f2a2568fcb5f53d1f79741846ef9e2",
+      "case_sha256": "edfba6d3fb6621ee79151e15bd54fd030fa8c05da0ab1dd7dfab950b9df76868",
+      "starter_sha256": "64906f02b88fb8f25e32dc41bb88709b7de7f6439b16a3d7a33e1d8d50739168",
+      "injection": "prompt-body",
+      "changed_files": [
+        "events.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 2,
+      "lines_removed": 1,
+      "source_lines_added": 2,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 48.703,
+        "total_tokens": 30810,
+        "cost_usd": 0.0015064168400000001,
+        "input_tokens": 17704,
+        "output_tokens": 574,
+        "reasoning_tokens": 820,
+        "cache_read_tokens": 11712,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 55,
+      "grader_os": "windows-11",
+      "case": "02-native-feature",
+      "condition": "baseline",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skill_bytes": 0,
+      "prompt_sha256": "2d61a1a7b3e75d3bb8fa0efd3ef8f4e3687fa687cb93781346ab2d1c2f9250e8",
+      "case_sha256": "08fdbcbddd484e4eaf8720c91401824ffede52786e7733b136a9b207502bf3af",
+      "starter_sha256": "240658fb5ff9da5a0000e7da99950235226c4836fdb5104272cf03d4f9fdc540",
+      "injection": "prompt-body",
+      "changed_files": [
+        "totals.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 44,
+      "lines_removed": 1,
+      "source_lines_added": 44,
+      "source_lines_removed": 1,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 20.156,
+        "total_tokens": 21341,
+        "cost_usd": 0.003513,
+        "input_tokens": 6578,
+        "output_tokens": 726,
+        "reasoning_tokens": 2517,
+        "cache_read_tokens": 11520,
+        "cache_write_tokens": 0,
+        "tool_calls": 4,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    },
+    {
+      "order": 56,
+      "grader_os": "windows-11",
+      "case": "07-compat-refactor",
+      "condition": "baseline",
+      "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "harness": "opencode",
+      "profile": "opencode-2.3.0-windows-prompt",
+      "trial": 1,
+      "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "skill_bytes": 0,
+      "prompt_sha256": "eec7e4e948a3865b8be9d451b90dfea23965e853bed53d832d8ec2f5dd1a9f06",
+      "case_sha256": "f6a48e882642297a1519ea2b6fee465ff5405be2c0a779beedd38db5867d1c71",
+      "starter_sha256": "75cd3986104efb724ca0477b7078604ac73930442fba6b9ebf609960c7d49bb6",
+      "injection": "prompt-body",
+      "changed_files": [
+        "fees.py"
+      ],
+      "scope_violations": [],
+      "lines_added": 5,
+      "lines_removed": 5,
+      "source_lines_added": 5,
+      "source_lines_removed": 5,
+      "status": "pass",
+      "checks": {
+        "smoke": {
+          "returncode": 0,
+          "skipped": false
+        },
+        "hidden": {
+          "returncode": 0,
+          "skipped": false
+        }
+      },
+      "metrics": {
+        "elapsed_seconds": 12.235,
+        "total_tokens": 22982,
+        "cost_usd": 0.0011626299,
+        "input_tokens": 9766,
+        "output_tokens": 734,
+        "reasoning_tokens": 245,
+        "cache_read_tokens": 12237,
+        "cache_write_tokens": 0,
+        "tool_calls": 5,
+        "source": "OpenCode v2 step_finish events",
+        "notes": "Input excludes cache reads/writes and output excludes reasoning. Cost is a CLI estimate if available.",
+        "origin": "opencode-v2",
+        "sha256": null
+      },
+      "agent_exit": 0,
+      "agent_error": null
+    }
+  ]
+}

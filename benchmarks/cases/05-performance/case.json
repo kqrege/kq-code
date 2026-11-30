@@ -1,0 +1,13 @@
+{
+  "title": "Replace quadratic membership scans",
+  "category": "performance / complexity",
+  "language": "python",
+  "source": "events.py",
+  "allowed_changes": [
+    "events.py"
+  ],
+  "allowed_new_tests": [
+    "test_*.py"
+  ],
+  "prompt": "Optimize select_allowed(events, allowed) in events.py. Inputs are finite lists of hashable objects with consistent hash/equality, typically strings. Return events whose values occur in allowed, preserving event order, duplicates and the original event objects. Do not mutate inputs. Target expected O(len(events)+len(allowed)) time, O(len(allowed)) extra space excluding output. No dependencies; keep existing tests."
+}

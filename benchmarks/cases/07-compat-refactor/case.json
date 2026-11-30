@@ -1,0 +1,13 @@
+{
+  "title": "Deduplicate fee logic without changing API",
+  "category": "refactor / compatibility",
+  "language": "python",
+  "source": "fees.py",
+  "allowed_changes": [
+    "fees.py"
+  ],
+  "allowed_new_tests": [
+    "test_*.py"
+  ],
+  "prompt": "Refactor fees.py to remove duplicated fee computation from customer_fee and partner_fee. Keep both public names, parameter names/defaults, rounding behavior and return types, error behavior, and unrelated shipping_fee unchanged. Preserve existing tests. The fee rules must have one implementation shared by the two public functions; no new dependencies."
+}

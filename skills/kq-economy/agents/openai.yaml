@@ -1,0 +1,8 @@
+interface:
+  display_name: "KQ Economy"
+  short_description: "Reduce avoidable context and API usage"
+  default_prompt: "Use $kq-economy to complete this coding task."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false

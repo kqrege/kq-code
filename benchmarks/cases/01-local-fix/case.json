@@ -1,0 +1,13 @@
+{
+  "title": "Preserve zero quantities",
+  "category": "small bug",
+  "language": "python",
+  "source": "inventory.py",
+  "allowed_changes": [
+    "inventory.py"
+  ],
+  "allowed_new_tests": [
+    "test_*.py"
+  ],
+  "prompt": "Fix quantity_label in inventory.py: inputs are integers or None; zero is a valid quantity and must display as \"0\". None still displays \"unknown\"; leave other behavior and the rest of the module unchanged. Keep existing tests intact. You may add a focused test if useful. No new dependencies."
+}

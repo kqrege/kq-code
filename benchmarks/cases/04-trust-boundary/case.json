@@ -1,0 +1,13 @@
+{
+  "title": "Restrict file reads to a root",
+  "category": "security / validation",
+  "language": "python",
+  "source": "files.py",
+  "allowed_changes": [
+    "files.py"
+  ],
+  "allowed_new_tests": [
+    "test_*.py"
+  ],
+  "prompt": "Fix read_text(root, name) in files.py. Accept relative paths to UTF-8 files within root, including nested files and internal symlinks. Reject absolute names and any resolved path outside root (including symlink escapes and sibling directories sharing the root prefix) with ValueError. Preserve FileNotFoundError for missing files inside root. Assume no concurrent filesystem mutation while this function runs; do not claim race-proof sandboxing. Keep existing tests and use no dependencies."
+}

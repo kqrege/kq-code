@@ -1,0 +1,13 @@
+{
+  "title": "CSV totals with exact arithmetic",
+  "category": "feature / standard library",
+  "language": "python",
+  "source": "totals.py",
+  "allowed_changes": [
+    "totals.py"
+  ],
+  "allowed_new_tests": [
+    "test_*.py"
+  ],
+  "prompt": "Implement totals(text) in totals.py. Read a CSV string with header item,amount; use Decimal arithmetic and return a dictionary mapping each item exactly as parsed to its summed Decimal. Support quoted item names, duplicate items, CRLF and header-only input. Reject blank item names (including whitespace-only), missing/extra fields, missing or different header, and non-finite or invalid amounts with ValueError. Preserve item text, use no dependencies, and do not modify existing tests."
+}

@@ -1,0 +1,8 @@
+interface:
+  display_name: "KQ Deep"
+  short_description: "Deep investigation and risk-based verification"
+  default_prompt: "Use $kq-deep to complete this coding task."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false

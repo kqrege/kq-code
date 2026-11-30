@@ -1,0 +1,8 @@
+interface:
+  display_name: "KQ Fast"
+  short_description: "Quick edits with necessary verification"
+  default_prompt: "Use $kq-fast to complete this coding task."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false
