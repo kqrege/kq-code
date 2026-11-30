@@ -91,7 +91,9 @@ The objective is smaller *complete* implementations, not code golf. KQ avoids re
 
 ## Benchmarks
 
-The first live comparison ran **56 attempts** in OpenCode 2.3.0 using DeepSeek V4.1 Flash 1017. Deep passed **6 of 7** cases. Balance, Economy, original KQ, Caveman and no skill each passed **5**. Fast passed **4** and Ponytail passed **2**. This was one trial per case and condition. [Results, usage and exact settings](benchmarks/results/README.md)
+Fast v2.0.1 improved over v2.0.0 on both models in a **126-attempt follow-up**. On DeepSeek V4.1 Flash 1017 it passed **18/21**, up from **16/21** and ahead of no skill at **17/21**. On GPT-5.4 Mini it passed **15/21**, up from **14/21**, while no skill passed **18/21**. [Follow-up results and settings](benchmarks/results/2026-11-30-fast-followup.md)
+
+The v2.0.0 comparison ran **56 attempts** in OpenCode 2.3.0 using DeepSeek V4.1 Flash 1017. Deep passed **6 of 7** cases. Balance, Economy, original KQ, Caveman and no skill each passed **5**. Fast passed **4** and Ponytail passed **2**. This was one trial per case and condition. [Original results, usage and exact settings](benchmarks/results/README.md)
 
 | Test | Measures |
 | --- | --- |

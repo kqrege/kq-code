@@ -2,6 +2,10 @@
 
 [Back to KQ Code](../../README.md) · [Benchmark guide](../README.md)
 
+## Fast v2.0.1 follow-up · November 30, 2026
+
+The follow-up compares Fast v2.0.0, Fast v2.0.1, and no skill in 126 attempts across DeepSeek Flash 1017 and GPT-5.4 Mini. Fast v2.0.1 passed more attempts than v2.0.0 on both models. It beat no skill only on DeepSeek. [Diagnosis and matched comparisons](2026-11-30-fast-followup.md) · [Attempt data](2026-11-30-fast-followup.json)
+
 ## DeepSeek V4.1 Flash 1017 · November 30, 2026
 
 OpenCode ran seven coding tasks in eight conditions, with one attempt per task per condition. See the [full report](2026-11-30-deepseek-flash-1017.md) and [all 56 attempt records](2026-11-30-deepseek-flash-1017.json).
@@ -17,7 +21,7 @@ OpenCode ran seven coding tasks in eight conditions, with one attempt per task p
 | Caveman v5.1.0 | 5 | 2 |
 | Ponytail v5.3.3 | 2 | 5 |
 
-Deep passed one more case than the no-skill condition. That difference came from the trust-boundary task, where the no-skill attempt timed out. On four cases that both Economy and no skill passed, Economy's median paired estimated-cost ratio was 0.881 and its median paired token ratio was 1.491. Sixteen attempts failed the file-scope gate. The suite has one model and one trial per cell, so these numbers describe this run.
+Deep passed one more case than the no-skill condition. That difference came from the trust-boundary task, where the no-skill attempt timed out. On four cases that both Economy and no skill passed, the ratio of summed estimated costs was 0.881 and the ratio of summed tokens was 1.491. Sixteen attempts failed the file-scope gate. The suite has one model and one trial per cell, so these numbers describe this run.
 
 ### Experiment settings
 
