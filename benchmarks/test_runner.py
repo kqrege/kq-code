@@ -132,10 +132,11 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual(invoke.call_args.args[0], ['/fake/opencode', 'run', '--standalone', '--format', 'json', '--model', 'test/model', '--agent', 'build'])
         kwargs = invoke.call_args.kwargs
         self.assertEqual(kwargs['input'], (run / 'prompt.md').read_bytes())
-        self.assertEqual(kwargs['cwd'], run / 'workspace')
+        workspace = (run / 'workspace').resolve()
+        self.assertEqual(kwargs['cwd'], workspace)
         self.assertEqual(kwargs['env']['OPENCODE_DISABLE_CLAUDE_CODE'], '1')
         self.assertEqual(kwargs['env']['OPENCODE_CONFIG_PROJECT_DISABLE'], '1')
-        self.assertEqual(kwargs['env']['PWD'], str(run / 'workspace'))
+        self.assertEqual(kwargs['env']['PWD'], str(workspace))
         self.assertEqual(kwargs['env']['PYTHONDONTWRITEBYTECODE'], '1')
         self.fix(run)
         rc, result = self.score(run)
