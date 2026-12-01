@@ -2,6 +2,10 @@
 
 [Back to KQ Code](../../README.md) · [Benchmark guide](../README.md)
 
+## Checklist rerun · December 1, 2026
+
+All five DeepSeek sessions finished normally and left no scratch files after the setup added a shared verifier. Four passed all eight final checks and Economy passed five. The rerun cost $0.002543439 in OpenRouter usage. [Completion times, source files, and failure analysis](../demos/checklist/rerun-2026-12-01/README.md)
+
 ## Small-build case study · November 30, 2026
 
 DeepSeek V4.1 Flash 1017 built the same small Markdown CLI with no skill and each KQ edition. The case study includes source snapshots, blinded code review, scope outcomes, timings, tokens, and OpenRouter receipts. Total API usage was 2.59¢ including calibration. [Checklist CLI comparison](../demos/checklist/README.md)

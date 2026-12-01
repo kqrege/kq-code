@@ -4,6 +4,8 @@
 
 The task was to build `checklist.py`, a standalone Python CLI that counts open and completed Markdown tasks, skips fenced code, and supports files, standard input, and JSON output. Each run started from an empty directory. The requested deliverable was one file.
 
+[December 1 rerun with a dedicated verifier](rerun-2026-12-01/README.md) has normal completion times, billed costs, and the original failure diagnosis. All five rerun workspaces contained a single file.
+
 ## What happened
 
 **Balance had the lowest billed cost in this comparison. Fast saved its final source first. All five runs hit the eight-request cap and left a scratch file.** The grader rejected every original directory at the single-file scope check. All five retained CLI files passed the eight-test suite when replayed alone.

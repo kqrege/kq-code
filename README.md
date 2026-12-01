@@ -91,9 +91,23 @@ The objective is smaller *complete* implementations, not code golf. KQ avoids re
 
 ## Benchmarks
 
+### Checklist rerun with a dedicated verifier
+
+The same DeepSeek V4.1 Flash 1017 checklist task ran with writes limited to `checklist.py` and a shared smoke verifier. **All five sessions finished normally in 3–4 model requests and left no scratch files.** Economy passed **5/8** final tests because it mishandled CRLF fence closures. The other four passed **8/8**.
+
+| Condition | Actual completion time | Billed OpenRouter USD | Final tests |
+|---|---:|---:|---:|
+| No skill | 12.891 s | **$0.000427701** | 8/8 |
+| Balance | **10.000 s** | $0.000513981 | 8/8 |
+| Deep | 13.734 s | $0.000514248 | 8/8 |
+| Economy | 13.235 s | $0.000510396 | 5/8 |
+| Fast | 12.281 s | $0.000577113 | 8/8 |
+
+Completion time includes OpenCode startup, verification, and the final reply through normal CLI exit. The five reruns cost **$0.002543439 total**, about a quarter of a cent. [Rerun report and source files](benchmarks/demos/checklist/rerun-2026-12-01/README.md) · [Billing and grading evidence](benchmarks/demos/checklist/rerun-2026-12-01/evidence.json)
+
 ### Small-build case study
 
-DeepSeek V4.1 Flash 1017 built the same Markdown checklist CLI with no skill and each KQ edition. **All five runs hit the eight-request cap and left a scratch file. Every submission failed the single-file scope check.**
+In the original capped comparison, DeepSeek V4.1 Flash 1017 built the Markdown checklist CLI with no skill and each KQ edition. **All five runs hit the eight-request cap and left a scratch file. Every submission failed the single-file scope check.**
 
 | Condition | Actual OpenRouter charge | Last code save | Wall time to cap |
 |---|---:|---:|---:|
