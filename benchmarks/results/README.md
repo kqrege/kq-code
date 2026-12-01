@@ -2,6 +2,10 @@
 
 [Back to KQ Code](../../README.md) · [Benchmark guide](../README.md)
 
+## Small-build case study · November 30, 2026
+
+DeepSeek V4.1 Flash 1017 built the same small Markdown CLI with no skill and each KQ edition. The case study includes source snapshots, blinded code review, scope outcomes, timings, tokens, and OpenRouter receipts. Total API usage was 2.59¢ including calibration. [Checklist CLI comparison](../demos/checklist/README.md)
+
 ## Fast v2.0.1 follow-up · November 30, 2026
 
 The follow-up compares Fast v2.0.0, Fast v2.0.1, and no skill in 126 attempts across DeepSeek Flash 1017 and GPT-5.4 Mini. Fast v2.0.1 passed more attempts than v2.0.0 on both models. It beat no skill only on DeepSeek. [Diagnosis and matched comparisons](2026-11-30-fast-followup.md) · [Attempt data](2026-11-30-fast-followup.json)

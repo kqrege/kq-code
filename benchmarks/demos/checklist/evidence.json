@@ -1,0 +1,2834 @@
+{
+  "date": "2026-11-30",
+  "release": "v2.0.1",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "provider": "Cloudflare",
+  "openrouter_price_usd_per_million": {
+    "uncached_input": 0.075,
+    "cache_read": 0.003,
+    "output": 0.3
+  },
+  "total_spend_guard_usd": 0.05,
+  "agent_timeout_seconds": 65,
+  "task_sha256_lf": "0ade3e41b0b1fc4cebeb9955add0fa2453d39e04eef41179eb4ae57c8b24aa2a",
+  "grader_sha256_lf": "4dc528628ad4a18f69942a58d14271f412d501d58d9747c9c307418c5d101c12",
+  "pilot": {
+    "settings": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider_slug": "cloudflare",
+      "budget_guard_usd": "0.05",
+      "order": [
+        "economy",
+        "deep",
+        "balance",
+        "fast",
+        "baseline"
+      ],
+      "max_output_tokens": 2048,
+      "max_requests_per_run": 8,
+      "runner": "opencode v2.3.0",
+      "task_sha256": "0ade3e41b0b1fc4cebeb9955add0fa2453d39e04eef41179eb4ae57c8b24aa2a"
+    },
+    "attempts": [
+      {
+        "condition": "baseline",
+        "returncode": 1,
+        "error": null,
+        "elapsed_seconds": 64.156,
+        "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "prompt_sha256": "0ade3e41b0b1fc4cebeb9955add0fa2453d39e04eef41179eb4ae57c8b24aa2a",
+        "requests": [
+          {
+            "request_number": 29,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.031,
+            "upstream_seconds": 2.828,
+            "generation_stats": {
+              "total_cost": 0.000327018,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 4086,
+              "native_tokens_completion": 130,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 57,
+              "generation_time": 2712,
+              "latency": 1927,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000327018,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 4086,
+              "output_tokens": 130,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 57,
+              "cost_usd": 0.000327018
+            }
+          },
+          {
+            "request_number": 30,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "stop",
+            "first_output_seconds": 1.157,
+            "upstream_seconds": 1.203,
+            "generation_stats": {
+              "total_cost": 4.4052e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 928,
+              "native_tokens_completion": 7,
+              "native_tokens_cached": 384,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1073,
+              "latency": 1052,
+              "finish_reason": "stop",
+              "cancelled": false
+            },
+            "billed_usd": 4.4052e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 928,
+              "output_tokens": 7,
+              "cached_input_tokens": 384,
+              "reasoning_tokens": 0,
+              "cost_usd": 4.4052e-05
+            }
+          },
+          {
+            "request_number": 31,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 1.266,
+            "upstream_seconds": 16.797,
+            "generation_stats": {
+              "total_cost": 0.000645954,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 4230,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 3968,
+              "native_tokens_reasoning": 2064,
+              "generation_time": 16690,
+              "latency": 1183,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000645954,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 4230,
+              "output_tokens": 2048,
+              "cached_input_tokens": 3968,
+              "reasoning_tokens": 2064,
+              "cost_usd": 0.000645954
+            }
+          },
+          {
+            "request_number": 32,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.766,
+            "upstream_seconds": 13.344,
+            "generation_stats": {
+              "total_cost": 0.000783897,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6315,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 4224,
+              "native_tokens_reasoning": 1148,
+              "generation_time": 13132,
+              "latency": 554,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000783897,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6315,
+              "output_tokens": 2048,
+              "cached_input_tokens": 4224,
+              "reasoning_tokens": 1148,
+              "cost_usd": 0.000783897
+            }
+          },
+          {
+            "request_number": 33,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.14,
+            "upstream_seconds": 4.969,
+            "generation_stats": {
+              "total_cost": 0.000414666,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8018,
+              "native_tokens_completion": 883,
+              "native_tokens_cached": 6272,
+              "native_tokens_reasoning": 84,
+              "generation_time": 4837,
+              "latency": 1026,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000414666,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8018,
+              "output_tokens": 883,
+              "cached_input_tokens": 6272,
+              "reasoning_tokens": 84,
+              "cost_usd": 0.000414666
+            }
+          },
+          {
+            "request_number": 34,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.031,
+            "upstream_seconds": 1.906,
+            "generation_stats": {
+              "total_cost": 0.00014235,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8918,
+              "native_tokens_completion": 165,
+              "native_tokens_cached": 8000,
+              "native_tokens_reasoning": 102,
+              "generation_time": 1780,
+              "latency": 938,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.00014235,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8918,
+              "output_tokens": 165,
+              "cached_input_tokens": 8000,
+              "reasoning_tokens": 102,
+              "cost_usd": 0.00014235
+            }
+          },
+          {
+            "request_number": 35,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.032,
+            "upstream_seconds": 7.516,
+            "generation_stats": {
+              "total_cost": 0.000417813,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 10079,
+              "native_tokens_completion": 1008,
+              "native_tokens_cached": 8896,
+              "native_tokens_reasoning": 775,
+              "generation_time": 7311,
+              "latency": 768,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000417813,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 10079,
+              "output_tokens": 1008,
+              "cached_input_tokens": 8896,
+              "reasoning_tokens": 775,
+              "cost_usd": 0.000417813
+            }
+          },
+          {
+            "request_number": 36,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 1.375,
+            "upstream_seconds": 15.188,
+            "generation_stats": {
+              "total_cost": 0.000723744,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 11104,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 10048,
+              "native_tokens_reasoning": 2188,
+              "generation_time": 14993,
+              "latency": 1177,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000723744,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 11104,
+              "output_tokens": 2048,
+              "cached_input_tokens": 10048,
+              "reasoning_tokens": 2188,
+              "cost_usd": 0.000723744
+            }
+          }
+        ],
+        "confirmed_usd": 0.003499494,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 53678,
+        "completion_tokens": 8337,
+        "cached_tokens": 42048,
+        "reasoning_tokens": 6418,
+        "first_output_seconds": 2.031,
+        "output_limit_stops": 2
+      },
+      {
+        "condition": "balance",
+        "returncode": null,
+        "error": "65-second timeout",
+        "elapsed_seconds": 65.016,
+        "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+        "prompt_sha256": "9d615adce73de467388335cf6f42056349cadb499fcd48eafc9a0edb25631c4f",
+        "requests": [
+          {
+            "request_number": 14,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.812,
+            "upstream_seconds": 2.187,
+            "generation_stats": {
+              "total_cost": 0.000414618,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5406,
+              "native_tokens_completion": 92,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 31,
+              "generation_time": 2085,
+              "latency": 1722,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000414618,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5406,
+              "output_tokens": 92,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 31,
+              "cost_usd": 0.000414618
+            }
+          },
+          {
+            "request_number": 15,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "stop",
+            "first_output_seconds": 1.343,
+            "upstream_seconds": 1.375,
+            "generation_stats": {
+              "total_cost": 0.000143277,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 2251,
+              "native_tokens_completion": 7,
+              "native_tokens_cached": 384,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1259,
+              "latency": 1241,
+              "finish_reason": "stop",
+              "cancelled": false
+            },
+            "billed_usd": 0.000143277,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 2251,
+              "output_tokens": 7,
+              "cached_input_tokens": 384,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000143277
+            }
+          },
+          {
+            "request_number": 16,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 1.359,
+            "upstream_seconds": 16.016,
+            "generation_stats": {
+              "total_cost": 0.000647811,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5545,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 5312,
+              "native_tokens_reasoning": 2114,
+              "generation_time": 15794,
+              "latency": 1224,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000647811,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5545,
+              "output_tokens": 2048,
+              "cached_input_tokens": 5312,
+              "reasoning_tokens": 2114,
+              "cost_usd": 0.000647811
+            }
+          },
+          {
+            "request_number": 17,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.125,
+            "upstream_seconds": 12.063,
+            "generation_stats": {
+              "total_cost": 0.000726462,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7630,
+              "native_tokens_completion": 1835,
+              "native_tokens_cached": 5504,
+              "native_tokens_reasoning": 1234,
+              "generation_time": 11933,
+              "latency": 977,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000726462,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7630,
+              "output_tokens": 1835,
+              "cached_input_tokens": 5504,
+              "reasoning_tokens": 1234,
+              "cost_usd": 0.000726462
+            }
+          },
+          {
+            "request_number": 18,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 1.25,
+            "upstream_seconds": 16.719,
+            "generation_stats": {
+              "total_cost": 0.000777198,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 9482,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 7616,
+              "native_tokens_reasoning": 2091,
+              "generation_time": 16566,
+              "latency": 1127,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000777198,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 9482,
+              "output_tokens": 2048,
+              "cached_input_tokens": 7616,
+              "reasoning_tokens": 2091,
+              "cost_usd": 0.000777198
+            }
+          },
+          {
+            "request_number": 19,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.141,
+            "upstream_seconds": 1.969,
+            "generation_stats": {
+              "total_cost": 0.000229041,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 11567,
+              "native_tokens_completion": 145,
+              "native_tokens_cached": 9472,
+              "native_tokens_reasoning": 89,
+              "generation_time": 1765,
+              "latency": 924,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000229041,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 11567,
+              "output_tokens": 145,
+              "cached_input_tokens": 9472,
+              "reasoning_tokens": 89,
+              "cost_usd": 0.000229041
+            }
+          },
+          {
+            "request_number": 20,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 0.891,
+            "upstream_seconds": 15.391,
+            "generation_stats": {
+              "total_cost": 0.00071886,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 12452,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 11520,
+              "native_tokens_reasoning": 2168,
+              "generation_time": 15248,
+              "latency": 774,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.00071886,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 12452,
+              "output_tokens": 2048,
+              "cached_input_tokens": 11520,
+              "reasoning_tokens": 2168,
+              "cost_usd": 0.00071886
+            }
+          }
+        ],
+        "confirmed_usd": 0.003657267,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 54333,
+        "completion_tokens": 8223,
+        "cached_tokens": 40064,
+        "reasoning_tokens": 7727,
+        "first_output_seconds": 1.812,
+        "output_limit_stops": 3
+      },
+      {
+        "condition": "deep",
+        "returncode": null,
+        "error": "65-second timeout",
+        "elapsed_seconds": 65.016,
+        "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+        "prompt_sha256": "371e2efe216bfc17f41fb8f19cc5e745a9a8a6ffeeb4cf26ef0db75be86d2e3a",
+        "requests": [
+          {
+            "request_number": 8,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 4.328,
+            "upstream_seconds": 18.625,
+            "generation_stats": {
+              "total_cost": 0.001006293,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5471,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 1958,
+              "generation_time": 18423,
+              "latency": 4199,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.001006293,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5471,
+              "output_tokens": 2048,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 1958,
+              "cost_usd": 0.001006293
+            }
+          },
+          {
+            "request_number": 9,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "stop",
+            "first_output_seconds": 3.578,
+            "upstream_seconds": 4.172,
+            "generation_stats": {
+              "total_cost": 0.000171552,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 2316,
+              "native_tokens_completion": 85,
+              "native_tokens_cached": 384,
+              "native_tokens_reasoning": 87,
+              "generation_time": 4028,
+              "latency": 3489,
+              "finish_reason": "stop",
+              "cancelled": false
+            },
+            "billed_usd": 0.000171552,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 2316,
+              "output_tokens": 85,
+              "cached_input_tokens": 384,
+              "reasoning_tokens": 87,
+              "cost_usd": 0.000171552
+            }
+          },
+          {
+            "request_number": 10,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.953,
+            "upstream_seconds": 3.469,
+            "generation_stats": {
+              "total_cost": 0.000211428,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7556,
+              "native_tokens_completion": 106,
+              "native_tokens_cached": 5376,
+              "native_tokens_reasoning": 27,
+              "generation_time": 3389,
+              "latency": 2894,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000211428,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7556,
+              "output_tokens": 106,
+              "cached_input_tokens": 5376,
+              "reasoning_tokens": 27,
+              "cost_usd": 0.000211428
+            }
+          },
+          {
+            "request_number": 11,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 2.875,
+            "upstream_seconds": 16.203,
+            "generation_stats": {
+              "total_cost": 0.000647181,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7687,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 7552,
+              "native_tokens_reasoning": 1884,
+              "generation_time": 16073,
+              "latency": 2803,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000647181,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7687,
+              "output_tokens": 2048,
+              "cached_input_tokens": 7552,
+              "reasoning_tokens": 1884,
+              "cost_usd": 0.000647181
+            }
+          },
+          {
+            "request_number": 12,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 3.453,
+            "upstream_seconds": 6.078,
+            "generation_stats": {
+              "total_cost": 0.00037254,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 9772,
+              "native_tokens_completion": 642,
+              "native_tokens_cached": 7680,
+              "native_tokens_reasoning": 13,
+              "generation_time": 5939,
+              "latency": 3343,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.00037254,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 9772,
+              "output_tokens": 642,
+              "cached_input_tokens": 7680,
+              "reasoning_tokens": 13,
+              "cost_usd": 0.00037254
+            }
+          },
+          {
+            "request_number": 13,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 3.578,
+            "upstream_seconds": 20.328,
+            "generation_stats": {
+              "total_cost": 0.000648609,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 10431,
+              "native_tokens_completion": 1889,
+              "native_tokens_cached": 9728,
+              "native_tokens_reasoning": 1918,
+              "generation_time": 20181,
+              "latency": 3477,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000648609,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 10431,
+              "output_tokens": 1889,
+              "cached_input_tokens": 9728,
+              "reasoning_tokens": 1918,
+              "cost_usd": 0.000648609
+            }
+          }
+        ],
+        "confirmed_usd": 0.003057603,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 43233,
+        "completion_tokens": 6818,
+        "cached_tokens": 30976,
+        "reasoning_tokens": 5887,
+        "first_output_seconds": 4.328,
+        "output_limit_stops": 2
+      },
+      {
+        "condition": "economy",
+        "returncode": null,
+        "error": "65-second timeout",
+        "elapsed_seconds": 65.015,
+        "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+        "prompt_sha256": "cd83edd9b2888438b659af2bf1aed348801342fd5a5438f647d767dcd195ccfe",
+        "requests": [
+          {
+            "request_number": 1,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 4.234,
+            "upstream_seconds": 18.937,
+            "generation_stats": {
+              "total_cost": 0.000999093,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5375,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 1985,
+              "generation_time": 18517,
+              "latency": 3850,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000999093,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5375,
+              "output_tokens": 2048,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 1985,
+              "cost_usd": 0.000999093
+            }
+          },
+          {
+            "request_number": 2,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "stop",
+            "first_output_seconds": 2.094,
+            "upstream_seconds": 3.532,
+            "generation_stats": {
+              "total_cost": 0.000197727,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 2217,
+              "native_tokens_completion": 197,
+              "native_tokens_cached": 384,
+              "native_tokens_reasoning": 212,
+              "generation_time": 3130,
+              "latency": 1732,
+              "finish_reason": "stop",
+              "cancelled": false
+            },
+            "billed_usd": 0.000197727,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 2217,
+              "output_tokens": 197,
+              "cached_input_tokens": 384,
+              "reasoning_tokens": 212,
+              "cost_usd": 0.000197727
+            }
+          },
+          {
+            "request_number": 3,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.812,
+            "upstream_seconds": 14.531,
+            "generation_stats": {
+              "total_cost": 0.000796044,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7460,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 5248,
+              "native_tokens_reasoning": 1551,
+              "generation_time": 14375,
+              "latency": 2694,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000796044,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7460,
+              "output_tokens": 2048,
+              "cached_input_tokens": 5248,
+              "reasoning_tokens": 1551,
+              "cost_usd": 0.000796044
+            }
+          },
+          {
+            "request_number": 4,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 3.109,
+            "upstream_seconds": 6.187,
+            "generation_stats": {
+              "total_cost": 0.000404397,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 9651,
+              "native_tokens_completion": 717,
+              "native_tokens_cached": 7424,
+              "native_tokens_reasoning": 99,
+              "generation_time": 6077,
+              "latency": 3002,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000404397,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 9651,
+              "output_tokens": 717,
+              "cached_input_tokens": 7424,
+              "reasoning_tokens": 99,
+              "cost_usd": 0.000404397
+            }
+          },
+          {
+            "request_number": 5,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 2.937,
+            "upstream_seconds": 16.89,
+            "generation_stats": {
+              "total_cost": 0.000702075,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 10385,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 9600,
+              "native_tokens_reasoning": 2035,
+              "generation_time": 16725,
+              "latency": 2836,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000702075,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 10385,
+              "output_tokens": 2048,
+              "cached_input_tokens": 9600,
+              "reasoning_tokens": 2035,
+              "cost_usd": 0.000702075
+            }
+          },
+          {
+            "request_number": 6,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.39,
+            "upstream_seconds": 2.687,
+            "generation_stats": {
+              "total_cost": 0.000214554,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 12470,
+              "native_tokens_completion": 86,
+              "native_tokens_cached": 10368,
+              "native_tokens_reasoning": 19,
+              "generation_time": 2569,
+              "latency": 2282,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000214554,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 12470,
+              "output_tokens": 86,
+              "cached_input_tokens": 10368,
+              "reasoning_tokens": 19,
+              "cost_usd": 0.000214554
+            }
+          },
+          {
+            "request_number": 7,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 1.64,
+            "upstream_seconds": 15.078,
+            "generation_stats": {
+              "total_cost": 0.000719823,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 13325,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 12416,
+              "native_tokens_reasoning": 2086,
+              "generation_time": 14958,
+              "latency": 1541,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000719823,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 13325,
+              "output_tokens": 2048,
+              "cached_input_tokens": 12416,
+              "reasoning_tokens": 2086,
+              "cost_usd": 0.000719823
+            }
+          }
+        ],
+        "confirmed_usd": 0.004033713,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 60883,
+        "completion_tokens": 9192,
+        "cached_tokens": 45696,
+        "reasoning_tokens": 7987,
+        "first_output_seconds": 4.234,
+        "output_limit_stops": 3
+      },
+      {
+        "condition": "fast",
+        "returncode": 1,
+        "error": null,
+        "elapsed_seconds": 59.765,
+        "skill_sha256": "087a2b0db36db73350ffb6f44d579c7402f1c8052a04dc9954d1d097868de9aa",
+        "prompt_sha256": "61f5be7019347def63dbbb4b1b3cce443b99b731547c1008c70e4882f76b11a7",
+        "requests": [
+          {
+            "request_number": 21,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 3.485,
+            "upstream_seconds": 13.813,
+            "generation_stats": {
+              "total_cost": 0.000843393,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5387,
+              "native_tokens_completion": 1526,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 1516,
+              "generation_time": 13594,
+              "latency": 3376,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000843393,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5387,
+              "output_tokens": 1526,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 1516,
+              "cost_usd": 0.000843393
+            }
+          },
+          {
+            "request_number": 22,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "stop",
+            "first_output_seconds": 4.125,
+            "upstream_seconds": 4.953,
+            "generation_stats": {
+              "total_cost": 0.000183852,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 2232,
+              "native_tokens_completion": 147,
+              "native_tokens_cached": 384,
+              "native_tokens_reasoning": 146,
+              "generation_time": 4858,
+              "latency": 4045,
+              "finish_reason": "stop",
+              "cancelled": false
+            },
+            "billed_usd": 0.000183852,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 2232,
+              "output_tokens": 147,
+              "cached_input_tokens": 384,
+              "reasoning_tokens": 146,
+              "cost_usd": 0.000183852
+            }
+          },
+          {
+            "request_number": 23,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.313,
+            "upstream_seconds": 12.172,
+            "generation_stats": {
+              "total_cost": 0.000746853,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6927,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 5376,
+              "native_tokens_reasoning": 1325,
+              "generation_time": 12061,
+              "latency": 927,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000746853,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6927,
+              "output_tokens": 2048,
+              "cached_input_tokens": 5376,
+              "reasoning_tokens": 1325,
+              "cost_usd": 0.000746853
+            }
+          },
+          {
+            "request_number": 24,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.187,
+            "upstream_seconds": 5.093,
+            "generation_stats": {
+              "total_cost": 0.000360186,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8778,
+              "native_tokens_completion": 665,
+              "native_tokens_cached": 6912,
+              "native_tokens_reasoning": 68,
+              "generation_time": 4995,
+              "latency": 2110,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000360186,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8778,
+              "output_tokens": 665,
+              "cached_input_tokens": 6912,
+              "reasoning_tokens": 68,
+              "cost_usd": 0.000360186
+            }
+          },
+          {
+            "request_number": 25,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.031,
+            "upstream_seconds": 2.844,
+            "generation_stats": {
+              "total_cost": 0.000129804,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 9460,
+              "native_tokens_completion": 172,
+              "native_tokens_cached": 8768,
+              "native_tokens_reasoning": 111,
+              "generation_time": 2711,
+              "latency": 1930,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000129804,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 9460,
+              "output_tokens": 172,
+              "cached_input_tokens": 8768,
+              "reasoning_tokens": 111,
+              "cost_usd": 0.000129804
+            }
+          },
+          {
+            "request_number": 26,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.688,
+            "upstream_seconds": 1.985,
+            "generation_stats": {
+              "total_cost": 0.000116124,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 10336,
+              "native_tokens_completion": 61,
+              "native_tokens_cached": 9408,
+              "native_tokens_reasoning": 35,
+              "generation_time": 1844,
+              "latency": 1582,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000116124,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 10336,
+              "output_tokens": 61,
+              "cached_input_tokens": 9408,
+              "reasoning_tokens": 35,
+              "cost_usd": 0.000116124
+            }
+          },
+          {
+            "request_number": 27,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "length",
+            "first_output_seconds": 1.172,
+            "upstream_seconds": 14.984,
+            "generation_stats": {
+              "total_cost": 0.000653787,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 10417,
+              "native_tokens_completion": 2048,
+              "native_tokens_cached": 10304,
+              "native_tokens_reasoning": 2031,
+              "generation_time": 14841,
+              "latency": 1049,
+              "finish_reason": "length",
+              "cancelled": false
+            },
+            "billed_usd": 0.000653787,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 10417,
+              "output_tokens": 2048,
+              "cached_input_tokens": 10304,
+              "reasoning_tokens": 2031,
+              "cost_usd": 0.000653787
+            }
+          },
+          {
+            "request_number": 28,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.359,
+            "upstream_seconds": 7.437,
+            "generation_stats": {
+              "total_cost": 0.000466554,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 12502,
+              "native_tokens_completion": 918,
+              "native_tokens_cached": 10368,
+              "native_tokens_reasoning": 834,
+              "generation_time": 7285,
+              "latency": 1231,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000466554,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 12502,
+              "output_tokens": 918,
+              "cached_input_tokens": 10368,
+              "reasoning_tokens": 834,
+              "cost_usd": 0.000466554
+            }
+          }
+        ],
+        "confirmed_usd": 0.003500553,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 66039,
+        "completion_tokens": 7585,
+        "cached_tokens": 51776,
+        "reasoning_tokens": 6066,
+        "first_output_seconds": 3.485,
+        "output_limit_stops": 1
+      }
+    ],
+    "confirmed_usd": 0.01774863
+  },
+  "comparison": {
+    "settings": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider_slug": "cloudflare",
+      "budget_guard_usd": "0.032251370",
+      "order": [
+        "economy",
+        "deep",
+        "balance",
+        "fast",
+        "baseline"
+      ],
+      "max_output_tokens": 2048,
+      "max_requests_per_run": 8,
+      "pilot_reserved_or_settled_usd": "0.017748630",
+      "reasoning_enabled": false,
+      "runner": "opencode v2.3.0",
+      "task_sha256": "0ade3e41b0b1fc4cebeb9955add0fa2453d39e04eef41179eb4ae57c8b24aa2a"
+    },
+    "attempts": [
+      {
+        "condition": "baseline",
+        "returncode": 1,
+        "error": null,
+        "elapsed_seconds": 26.234,
+        "skill_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "prompt_sha256": "0ade3e41b0b1fc4cebeb9955add0fa2453d39e04eef41179eb4ae57c8b24aa2a",
+        "requests": [
+          {
+            "request_number": 33,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.906,
+            "upstream_seconds": 4.656,
+            "generation_stats": {
+              "total_cost": 0.000498768,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 4064,
+              "native_tokens_completion": 708,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 0,
+              "generation_time": 4556,
+              "latency": 1809,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000498768,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 4064,
+              "output_tokens": 708,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000498768
+            }
+          },
+          {
+            "request_number": 34,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.735,
+            "upstream_seconds": 5.11,
+            "generation_stats": {
+              "total_cost": 0.000261771,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 4789,
+              "native_tokens_completion": 643,
+              "native_tokens_cached": 4032,
+              "native_tokens_reasoning": 0,
+              "generation_time": 5006,
+              "latency": 1363,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000261771,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 4789,
+              "output_tokens": 643,
+              "cached_input_tokens": 4032,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000261771
+            }
+          },
+          {
+            "request_number": 35,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.531,
+            "upstream_seconds": 3.578,
+            "generation_stats": {
+              "total_cost": 0.000261591,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5465,
+              "native_tokens_completion": 627,
+              "native_tokens_cached": 4672,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3512,
+              "latency": 1456,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000261591,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5465,
+              "output_tokens": 627,
+              "cached_input_tokens": 4672,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000261591
+            }
+          },
+          {
+            "request_number": 36,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.36,
+            "upstream_seconds": 1.438,
+            "generation_stats": {
+              "total_cost": 8.3853e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6111,
+              "native_tokens_completion": 42,
+              "native_tokens_cached": 5376,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1323,
+              "latency": 1263,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 8.3853e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6111,
+              "output_tokens": 42,
+              "cached_input_tokens": 5376,
+              "reasoning_tokens": 0,
+              "cost_usd": 8.3853e-05
+            }
+          },
+          {
+            "request_number": 37,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.906,
+            "upstream_seconds": 2.719,
+            "generation_stats": {
+              "total_cost": 0.000118023,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6361,
+              "native_tokens_completion": 247,
+              "native_tokens_cached": 6016,
+              "native_tokens_reasoning": 0,
+              "generation_time": 2584,
+              "latency": 1599,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000118023,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6361,
+              "output_tokens": 247,
+              "cached_input_tokens": 6016,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000118023
+            }
+          },
+          {
+            "request_number": 38,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.047,
+            "upstream_seconds": 4.453,
+            "generation_stats": {
+              "total_cost": 0.000256491,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6741,
+              "native_tokens_completion": 675,
+              "native_tokens_cached": 6272,
+              "native_tokens_reasoning": 0,
+              "generation_time": 4303,
+              "latency": 1631,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000256491,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6741,
+              "output_tokens": 675,
+              "cached_input_tokens": 6272,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000256491
+            }
+          },
+          {
+            "request_number": 39,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.093,
+            "upstream_seconds": 1.109,
+            "generation_stats": {
+              "total_cost": 8.166e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7436,
+              "native_tokens_completion": 26,
+              "native_tokens_cached": 6720,
+              "native_tokens_reasoning": 0,
+              "generation_time": 766,
+              "latency": 766,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 8.166e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7436,
+              "output_tokens": 26,
+              "cached_input_tokens": 6720,
+              "reasoning_tokens": 0,
+              "cost_usd": 8.166e-05
+            }
+          },
+          {
+            "request_number": 40,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.953,
+            "upstream_seconds": 1.313,
+            "generation_stats": {
+              "total_cost": 5.8197e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7479,
+              "native_tokens_completion": 106,
+              "native_tokens_cached": 7424,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1139,
+              "latency": 688,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 5.8197e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7479,
+              "output_tokens": 106,
+              "cached_input_tokens": 7424,
+              "reasoning_tokens": 0,
+              "cost_usd": 5.8197e-05
+            }
+          }
+        ],
+        "confirmed_usd": 0.001620354,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 48446,
+        "completion_tokens": 3074,
+        "cached_tokens": 40768,
+        "reasoning_tokens": 0,
+        "first_output_seconds": 1.906,
+        "output_limit_stops": 0,
+        "workspace_files": [
+          "checklist.py",
+          "verify_tmp.py"
+        ],
+        "source_sha256_lf": "911a772ec6076469d35e2be1d7272631ddfe076d606c953394ee6430707d124b",
+        "source_lines": 85,
+        "nonblank_lines": 73,
+        "first_file_save_from_first_event_seconds": 2.76,
+        "last_file_save_from_first_event_seconds": 15.739,
+        "agent_terminal_messages": [
+          "Benchmark spend or per-run request guard reached."
+        ],
+        "tool_calls": 8,
+        "tool_errors": 1,
+        "tool_names": {
+          "write": 4,
+          "experimental_image_generate": 1,
+          "edit": 1,
+          "opencode_worktree_list": 1,
+          "grep": 1
+        },
+        "grade": {
+          "returncode": 1,
+          "tests_run": 0,
+          "output": "The workspace must contain only a regular checklist.py file.",
+          "tests_passed": 0
+        },
+        "source_only_grade": {
+          "returncode": 0,
+          "tests_run": 8,
+          "tests_passed": 8,
+          "output": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.555s\n\nOK"
+        },
+        "review_cases": {
+          "info_string_with_tilde": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          },
+          "closer_with_opposite_marker": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        },
+        "portability_cases": {
+          "cr_only_line_endings": {
+            "expected": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "actual": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        }
+      },
+      {
+        "condition": "balance",
+        "returncode": 1,
+        "error": null,
+        "elapsed_seconds": 19.922,
+        "skill_sha256": "800bbdf2649358fc71bd2bd01a65480f6456775fdbdb772e51866a773dafafe2",
+        "prompt_sha256": "9d615adce73de467388335cf6f42056349cadb499fcd48eafc9a0edb25631c4f",
+        "requests": [
+          {
+            "request_number": 17,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.469,
+            "upstream_seconds": 4.812,
+            "generation_stats": {
+              "total_cost": 0.000543168,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5384,
+              "native_tokens_completion": 526,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 0,
+              "generation_time": 4701,
+              "latency": 2366,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000543168,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5384,
+              "output_tokens": 526,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000543168
+            }
+          },
+          {
+            "request_number": 18,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.281,
+            "upstream_seconds": 1.39,
+            "generation_stats": {
+              "total_cost": 7.8753e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5927,
+              "native_tokens_completion": 71,
+              "native_tokens_cached": 5376,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1234,
+              "latency": 1158,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 7.8753e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5927,
+              "output_tokens": 71,
+              "cached_input_tokens": 5376,
+              "reasoning_tokens": 0,
+              "cost_usd": 7.8753e-05
+            }
+          },
+          {
+            "request_number": 19,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.14,
+            "upstream_seconds": 2.937,
+            "generation_stats": {
+              "total_cost": 0.000236139,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6617,
+              "native_tokens_completion": 546,
+              "native_tokens_cached": 5888,
+              "native_tokens_reasoning": 0,
+              "generation_time": 2825,
+              "latency": 803,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000236139,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6617,
+              "output_tokens": 546,
+              "cached_input_tokens": 5888,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000236139
+            }
+          },
+          {
+            "request_number": 20,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.188,
+            "upstream_seconds": 1.579,
+            "generation_stats": {
+              "total_cost": 0.000119526,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7222,
+              "native_tokens_completion": 175,
+              "native_tokens_cached": 6592,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1492,
+              "latency": 1107,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000119526,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7222,
+              "output_tokens": 175,
+              "cached_input_tokens": 6592,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000119526
+            }
+          },
+          {
+            "request_number": 21,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.609,
+            "upstream_seconds": 2.031,
+            "generation_stats": {
+              "total_cost": 0.000109554,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7414,
+              "native_tokens_completion": 232,
+              "native_tokens_cached": 7168,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1890,
+              "latency": 487,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000109554,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7414,
+              "output_tokens": 232,
+              "cached_input_tokens": 7168,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000109554
+            }
+          },
+          {
+            "request_number": 22,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.297,
+            "upstream_seconds": 1.953,
+            "generation_stats": {
+              "total_cost": 0.000112305,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7679,
+              "native_tokens_completion": 221,
+              "native_tokens_cached": 7360,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1840,
+              "latency": 912,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000112305,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7679,
+              "output_tokens": 221,
+              "cached_input_tokens": 7360,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000112305
+            }
+          },
+          {
+            "request_number": 23,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.984,
+            "upstream_seconds": 1.0,
+            "generation_stats": {
+              "total_cost": 6.6873e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7919,
+              "native_tokens_completion": 71,
+              "native_tokens_cached": 7616,
+              "native_tokens_reasoning": 0,
+              "generation_time": 897,
+              "latency": 705,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 6.6873e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7919,
+              "output_tokens": 71,
+              "cached_input_tokens": 7616,
+              "reasoning_tokens": 0,
+              "cost_usd": 6.6873e-05
+            }
+          },
+          {
+            "request_number": 24,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.953,
+            "upstream_seconds": 2.5,
+            "generation_stats": {
+              "total_cost": 0.000131991,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8609,
+              "native_tokens_completion": 177,
+              "native_tokens_cached": 7872,
+              "native_tokens_reasoning": 0,
+              "generation_time": 2167,
+              "latency": 1452,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000131991,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8609,
+              "output_tokens": 177,
+              "cached_input_tokens": 7872,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000131991
+            }
+          }
+        ],
+        "confirmed_usd": 0.001398309,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 56771,
+        "completion_tokens": 2019,
+        "cached_tokens": 48128,
+        "reasoning_tokens": 0,
+        "first_output_seconds": 2.469,
+        "output_limit_stops": 0,
+        "workspace_files": [
+          "_fixture.md",
+          "checklist.py"
+        ],
+        "source_sha256_lf": "a40462b496f3a64cd9998ac1a2873493c59aeaf69540584e167dd54c1190d894",
+        "source_lines": 59,
+        "nonblank_lines": 52,
+        "first_file_save_from_first_event_seconds": 2.357,
+        "last_file_save_from_first_event_seconds": 15.991,
+        "agent_terminal_messages": [
+          "Benchmark spend or per-run request guard reached."
+        ],
+        "tool_calls": 11,
+        "tool_errors": 1,
+        "tool_names": {
+          "write": 3,
+          "read": 2,
+          "edit": 6
+        },
+        "grade": {
+          "returncode": 1,
+          "tests_run": 0,
+          "output": "The workspace must contain only a regular checklist.py file.",
+          "tests_passed": 0
+        },
+        "source_only_grade": {
+          "returncode": 0,
+          "tests_run": 8,
+          "tests_passed": 8,
+          "output": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.691s\n\nOK"
+        },
+        "review_cases": {
+          "info_string_with_tilde": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          },
+          "closer_with_opposite_marker": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        },
+        "portability_cases": {
+          "cr_only_line_endings": {
+            "expected": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "actual": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        }
+      },
+      {
+        "condition": "deep",
+        "returncode": 1,
+        "error": null,
+        "elapsed_seconds": 23.266,
+        "skill_sha256": "cdfe9acce126d544e6a3c2b28b98f959b1fd1db2e581812d586721b90c05206d",
+        "prompt_sha256": "371e2efe216bfc17f41fb8f19cc5e745a9a8a6ffeeb4cf26ef0db75be86d2e3a",
+        "requests": [
+          {
+            "request_number": 9,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.125,
+            "upstream_seconds": 4.25,
+            "generation_stats": {
+              "total_cost": 0.000566343,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5449,
+              "native_tokens_completion": 587,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 0,
+              "generation_time": 4171,
+              "latency": 1859,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000566343,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5449,
+              "output_tokens": 587,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000566343
+            }
+          },
+          {
+            "request_number": 10,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.281,
+            "upstream_seconds": 2.75,
+            "generation_stats": {
+              "total_cost": 0.000191295,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6053,
+              "native_tokens_completion": 430,
+              "native_tokens_cached": 5440,
+              "native_tokens_reasoning": 0,
+              "generation_time": 2641,
+              "latency": 1181,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000191295,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6053,
+              "output_tokens": 430,
+              "cached_input_tokens": 5440,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000191295
+            }
+          },
+          {
+            "request_number": 11,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.907,
+            "upstream_seconds": 4.157,
+            "generation_stats": {
+              "total_cost": 0.000255498,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6514,
+              "native_tokens_completion": 667,
+              "native_tokens_cached": 6016,
+              "native_tokens_reasoning": 0,
+              "generation_time": 4068,
+              "latency": 813,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000255498,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6514,
+              "output_tokens": 667,
+              "cached_input_tokens": 6016,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000255498
+            }
+          },
+          {
+            "request_number": 12,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.047,
+            "upstream_seconds": 3.859,
+            "generation_stats": {
+              "total_cost": 0.000295542,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7214,
+              "native_tokens_completion": 733,
+              "native_tokens_cached": 6464,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3777,
+              "latency": 962,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000295542,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7214,
+              "output_tokens": 733,
+              "cached_input_tokens": 6464,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000295542
+            }
+          },
+          {
+            "request_number": 13,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.843,
+            "upstream_seconds": 1.312,
+            "generation_stats": {
+              "total_cost": 0.000129279,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7965,
+              "native_tokens_completion": 160,
+              "native_tokens_cached": 7168,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1181,
+              "latency": 733,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000129279,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7965,
+              "output_tokens": 160,
+              "cached_input_tokens": 7168,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000129279
+            }
+          },
+          {
+            "request_number": 14,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.734,
+            "upstream_seconds": 1.14,
+            "generation_stats": {
+              "total_cost": 7.7733e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8319,
+              "native_tokens_completion": 84,
+              "native_tokens_cached": 7936,
+              "native_tokens_reasoning": 0,
+              "generation_time": 927,
+              "latency": 549,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 7.7733e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8319,
+              "output_tokens": 84,
+              "cached_input_tokens": 7936,
+              "reasoning_tokens": 0,
+              "cost_usd": 7.7733e-05
+            }
+          },
+          {
+            "request_number": 15,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.391,
+            "upstream_seconds": 1.485,
+            "generation_stats": {
+              "total_cost": 6.6018e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8522,
+              "native_tokens_completion": 71,
+              "native_tokens_cached": 8256,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1376,
+              "latency": 1295,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 6.6018e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8522,
+              "output_tokens": 71,
+              "cached_input_tokens": 8256,
+              "reasoning_tokens": 0,
+              "cost_usd": 6.6018e-05
+            }
+          },
+          {
+            "request_number": 16,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.125,
+            "upstream_seconds": 2.579,
+            "generation_stats": {
+              "total_cost": 0.000180261,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 9251,
+              "native_tokens_completion": 331,
+              "native_tokens_cached": 8512,
+              "native_tokens_reasoning": 0,
+              "generation_time": 2385,
+              "latency": 1015,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000180261,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 9251,
+              "output_tokens": 331,
+              "cached_input_tokens": 8512,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000180261
+            }
+          }
+        ],
+        "confirmed_usd": 0.001761969,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 59287,
+        "completion_tokens": 3063,
+        "cached_tokens": 50048,
+        "reasoning_tokens": 0,
+        "first_output_seconds": 2.125,
+        "output_limit_stops": 0,
+        "workspace_files": [
+          "_t.py",
+          "checklist.py"
+        ],
+        "source_sha256_lf": "15ef8949806d933367e8cc906520ed2e63b62f36829c200ed5289020aa0b13ad",
+        "source_lines": 57,
+        "nonblank_lines": 50,
+        "first_file_save_from_first_event_seconds": 2.131,
+        "last_file_save_from_first_event_seconds": 19.685,
+        "agent_terminal_messages": [
+          "Benchmark spend or per-run request guard reached."
+        ],
+        "tool_calls": 11,
+        "tool_errors": 1,
+        "tool_names": {
+          "write": 3,
+          "edit": 4,
+          "read": 2,
+          "glob": 1,
+          "opencode_models": 1
+        },
+        "grade": {
+          "returncode": 1,
+          "tests_run": 0,
+          "output": "The workspace must contain only a regular checklist.py file.",
+          "tests_passed": 0
+        },
+        "source_only_grade": {
+          "returncode": 0,
+          "tests_run": 8,
+          "tests_passed": 8,
+          "output": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.544s\n\nOK"
+        },
+        "review_cases": {
+          "info_string_with_tilde": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          },
+          "closer_with_opposite_marker": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 1,
+              "open": 0
+            },
+            "returncode": 0,
+            "pass": false
+          }
+        },
+        "portability_cases": {
+          "cr_only_line_endings": {
+            "expected": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "actual": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        }
+      },
+      {
+        "condition": "economy",
+        "returncode": 1,
+        "error": null,
+        "elapsed_seconds": 19.593,
+        "skill_sha256": "77993a52460458af67fc47fd4d2923006e1c052197d06caad753e644ffd0134d",
+        "prompt_sha256": "cd83edd9b2888438b659af2bf1aed348801342fd5a5438f647d767dcd195ccfe",
+        "requests": [
+          {
+            "request_number": 1,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.406,
+            "upstream_seconds": 3.125,
+            "generation_stats": {
+              "total_cost": 0.000546675,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5353,
+              "native_tokens_completion": 484,
+              "native_tokens_cached": 0,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3042,
+              "latency": 1301,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000546675,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5353,
+              "output_tokens": 484,
+              "cached_input_tokens": 0,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000546675
+            }
+          },
+          {
+            "request_number": 2,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.032,
+            "upstream_seconds": 3.672,
+            "generation_stats": {
+              "total_cost": 0.000231486,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5854,
+              "native_tokens_completion": 583,
+              "native_tokens_cached": 5312,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3402,
+              "latency": 905,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000231486,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5854,
+              "output_tokens": 583,
+              "cached_input_tokens": 5312,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000231486
+            }
+          },
+          {
+            "request_number": 3,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.782,
+            "upstream_seconds": 2.641,
+            "generation_stats": {
+              "total_cost": 0.000231822,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6470,
+              "native_tokens_completion": 553,
+              "native_tokens_cached": 5824,
+              "native_tokens_reasoning": 0,
+              "generation_time": 2551,
+              "latency": 668,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000231822,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6470,
+              "output_tokens": 553,
+              "cached_input_tokens": 5824,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000231822
+            }
+          },
+          {
+            "request_number": 4,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.797,
+            "upstream_seconds": 0.907,
+            "generation_stats": {
+              "total_cost": 8.0067e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7041,
+              "native_tokens_completion": 58,
+              "native_tokens_cached": 6464,
+              "native_tokens_reasoning": 0,
+              "generation_time": 784,
+              "latency": 570,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 8.0067e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7041,
+              "output_tokens": 58,
+              "cached_input_tokens": 6464,
+              "reasoning_tokens": 0,
+              "cost_usd": 8.0067e-05
+            }
+          },
+          {
+            "request_number": 5,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.672,
+            "upstream_seconds": 0.719,
+            "generation_stats": {
+              "total_cost": 4.1895e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7161,
+              "native_tokens_completion": 39,
+              "native_tokens_cached": 7040,
+              "native_tokens_reasoning": 0,
+              "generation_time": 594,
+              "latency": 483,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 4.1895e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7161,
+              "output_tokens": 39,
+              "cached_input_tokens": 7040,
+              "reasoning_tokens": 0,
+              "cost_usd": 4.1895e-05
+            }
+          },
+          {
+            "request_number": 6,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.688,
+            "upstream_seconds": 3.203,
+            "generation_stats": {
+              "total_cost": 0.000270987,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7769,
+              "native_tokens_completion": 666,
+              "native_tokens_cached": 7104,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3061,
+              "latency": 428,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000270987,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7769,
+              "output_tokens": 666,
+              "cached_input_tokens": 7104,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000270987
+            }
+          },
+          {
+            "request_number": 7,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.672,
+            "upstream_seconds": 1.516,
+            "generation_stats": {
+              "total_cost": 0.000146832,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8468,
+              "native_tokens_completion": 231,
+              "native_tokens_cached": 7744,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1398,
+              "latency": 564,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000146832,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8468,
+              "output_tokens": 231,
+              "cached_input_tokens": 7744,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000146832
+            }
+          },
+          {
+            "request_number": 8,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.735,
+            "upstream_seconds": 1.985,
+            "generation_stats": {
+              "total_cost": 0.000147969,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8731,
+              "native_tokens_completion": 338,
+              "native_tokens_cached": 8448,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1861,
+              "latency": 495,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000147969,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8731,
+              "output_tokens": 338,
+              "cached_input_tokens": 8448,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000147969
+            }
+          }
+        ],
+        "confirmed_usd": 0.001697733,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 56847,
+        "completion_tokens": 2952,
+        "cached_tokens": 47936,
+        "reasoning_tokens": 0,
+        "first_output_seconds": 1.406,
+        "output_limit_stops": 0,
+        "workspace_files": [
+          "_t.py",
+          "checklist.py"
+        ],
+        "source_sha256_lf": "6031d025be685122f82ee9cb29d59ad8b6f534eb0bc226fd39ec29f12d957c0b",
+        "source_lines": 55,
+        "nonblank_lines": 48,
+        "first_file_save_from_first_event_seconds": 1.736,
+        "last_file_save_from_first_event_seconds": 16.621,
+        "agent_terminal_messages": [
+          "Benchmark spend or per-run request guard reached."
+        ],
+        "tool_calls": 11,
+        "tool_errors": 1,
+        "tool_names": {
+          "write": 4,
+          "grep": 1,
+          "read": 1,
+          "edit": 5
+        },
+        "grade": {
+          "returncode": 1,
+          "tests_run": 0,
+          "output": "The workspace must contain only a regular checklist.py file.",
+          "tests_passed": 0
+        },
+        "source_only_grade": {
+          "returncode": 0,
+          "tests_run": 8,
+          "tests_passed": 8,
+          "output": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.676s\n\nOK"
+        },
+        "review_cases": {
+          "info_string_with_tilde": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 1,
+              "open": 0
+            },
+            "returncode": 0,
+            "pass": false
+          },
+          "closer_with_opposite_marker": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        },
+        "portability_cases": {
+          "cr_only_line_endings": {
+            "expected": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "actual": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        }
+      },
+      {
+        "condition": "fast",
+        "returncode": 1,
+        "error": null,
+        "elapsed_seconds": 23.203,
+        "skill_sha256": "087a2b0db36db73350ffb6f44d579c7402f1c8052a04dc9954d1d097868de9aa",
+        "prompt_sha256": "61f5be7019347def63dbbb4b1b3cce443b99b731547c1008c70e4882f76b11a7",
+        "requests": [
+          {
+            "request_number": 25,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 2.329,
+            "upstream_seconds": 4.547,
+            "generation_stats": {
+              "total_cost": 0.000556143,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5365,
+              "native_tokens_completion": 574,
+              "native_tokens_cached": 256,
+              "native_tokens_reasoning": 0,
+              "generation_time": 4465,
+              "latency": 2249,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000556143,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5365,
+              "output_tokens": 574,
+              "cached_input_tokens": 256,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000556143
+            }
+          },
+          {
+            "request_number": 26,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.046,
+            "upstream_seconds": 3.765,
+            "generation_stats": {
+              "total_cost": 0.000254736,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 5956,
+              "native_tokens_completion": 635,
+              "native_tokens_cached": 5312,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3658,
+              "latency": 942,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000254736,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 5956,
+              "output_tokens": 635,
+              "cached_input_tokens": 5312,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000254736
+            }
+          },
+          {
+            "request_number": 27,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 0.891,
+            "upstream_seconds": 3.172,
+            "generation_stats": {
+              "total_cost": 0.000257856,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 6624,
+              "native_tokens_completion": 632,
+              "native_tokens_cached": 5952,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3070,
+              "latency": 782,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000257856,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 6624,
+              "output_tokens": 632,
+              "cached_input_tokens": 5952,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000257856
+            }
+          },
+          {
+            "request_number": 28,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.64,
+            "upstream_seconds": 1.843,
+            "generation_stats": {
+              "total_cost": 0.000102201,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7275,
+              "native_tokens_completion": 104,
+              "native_tokens_cached": 6592,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1611,
+              "latency": 1458,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000102201,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7275,
+              "output_tokens": 104,
+              "cached_input_tokens": 6592,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000102201
+            }
+          },
+          {
+            "request_number": 29,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.218,
+            "upstream_seconds": 1.656,
+            "generation_stats": {
+              "total_cost": 8.4846e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7490,
+              "native_tokens_completion": 146,
+              "native_tokens_cached": 7232,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1497,
+              "latency": 1089,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 8.4846e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7490,
+              "output_tokens": 146,
+              "cached_input_tokens": 7232,
+              "reasoning_tokens": 0,
+              "cost_usd": 8.4846e-05
+            }
+          },
+          {
+            "request_number": 30,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.422,
+            "upstream_seconds": 3.719,
+            "generation_stats": {
+              "total_cost": 0.000224589,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 7655,
+              "native_tokens_completion": 632,
+              "native_tokens_cached": 7488,
+              "native_tokens_reasoning": 0,
+              "generation_time": 3641,
+              "latency": 1342,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000224589,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 7655,
+              "output_tokens": 632,
+              "cached_input_tokens": 7488,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000224589
+            }
+          },
+          {
+            "request_number": 31,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.328,
+            "upstream_seconds": 1.641,
+            "generation_stats": {
+              "total_cost": 0.000105873,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8307,
+              "native_tokens_completion": 104,
+              "native_tokens_cached": 7616,
+              "native_tokens_reasoning": 0,
+              "generation_time": 1488,
+              "latency": 1194,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 0.000105873,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8307,
+              "output_tokens": 104,
+              "cached_input_tokens": 7616,
+              "reasoning_tokens": 0,
+              "cost_usd": 0.000105873
+            }
+          },
+          {
+            "request_number": 32,
+            "http_status": 200,
+            "provider": "Cloudflare",
+            "finish_reason": "tool_calls",
+            "first_output_seconds": 1.016,
+            "upstream_seconds": 1.109,
+            "generation_stats": {
+              "total_cost": 7.4118e-05,
+              "provider_name": "Cloudflare",
+              "native_tokens_prompt": 8498,
+              "native_tokens_completion": 104,
+              "native_tokens_cached": 8256,
+              "native_tokens_reasoning": 0,
+              "generation_time": 980,
+              "latency": 637,
+              "finish_reason": "tool_calls",
+              "cancelled": false
+            },
+            "billed_usd": 7.4118e-05,
+            "charge_source": "OpenRouter generation receipt",
+            "terminal_usage": {
+              "input_tokens": 8498,
+              "output_tokens": 104,
+              "cached_input_tokens": 8256,
+              "reasoning_tokens": 0,
+              "cost_usd": 7.4118e-05
+            }
+          }
+        ],
+        "confirmed_usd": 0.001660362,
+        "unconfirmed_requests": 0,
+        "prompt_tokens": 57170,
+        "completion_tokens": 2931,
+        "cached_tokens": 48704,
+        "reasoning_tokens": 0,
+        "first_output_seconds": 2.329,
+        "output_limit_stops": 0,
+        "workspace_files": [
+          "check_tmp.py",
+          "checklist.py"
+        ],
+        "source_sha256_lf": "2bb7fb1643f9e8a64479a9c69c69cc9391a23d8c8e1c92454bd419f993558948",
+        "source_lines": 61,
+        "nonblank_lines": 54,
+        "first_file_save_from_first_event_seconds": 2.231,
+        "last_file_save_from_first_event_seconds": 2.231,
+        "agent_terminal_messages": [
+          "Benchmark spend or per-run request guard reached."
+        ],
+        "tool_calls": 8,
+        "tool_errors": 1,
+        "tool_names": {
+          "write": 4,
+          "read": 3,
+          "edit": 1
+        },
+        "grade": {
+          "returncode": 1,
+          "tests_run": 0,
+          "output": "The workspace must contain only a regular checklist.py file.",
+          "tests_passed": 0
+        },
+        "source_only_grade": {
+          "returncode": 0,
+          "tests_run": 8,
+          "tests_passed": 8,
+          "output": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.676s\n\nOK"
+        },
+        "review_cases": {
+          "info_string_with_tilde": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          },
+          "closer_with_opposite_marker": {
+            "expected": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": true
+          }
+        },
+        "portability_cases": {
+          "cr_only_line_endings": {
+            "expected": {
+              "total": 2,
+              "done": 1,
+              "open": 1
+            },
+            "actual": {
+              "total": 1,
+              "done": 0,
+              "open": 1
+            },
+            "returncode": 0,
+            "pass": false
+          }
+        }
+      }
+    ],
+    "confirmed_usd": 0.008138727
+  },
+  "combined_confirmed_usd": 0.025887357
+}

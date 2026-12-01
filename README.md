@@ -91,6 +91,22 @@ The objective is smaller *complete* implementations, not code golf. KQ avoids re
 
 ## Benchmarks
 
+### Small-build case study
+
+DeepSeek V4.1 Flash 1017 built the same Markdown checklist CLI with no skill and each KQ edition. **All five runs hit the eight-request cap and left a scratch file. Every submission failed the single-file scope check.**
+
+| Condition | Actual OpenRouter charge | Last code save | Wall time to cap |
+|---|---:|---:|---:|
+| No skill | $0.001620354 | 15.74 s | 26.23 s |
+| Balance | **$0.001398309** | 15.99 s | 19.92 s |
+| Deep | $0.001761969 | 19.69 s | 23.27 s |
+| Economy | $0.001697733 | 16.62 s | 19.59 s |
+| Fast | $0.001660362 | **2.23 s** | 23.20 s |
+
+Last code save measures time from the first OpenCode event. Each archived CLI passed eight shared tests in isolation. Blind review found fence-handling bugs in Deep and Economy and a CR-only line-ending issue in Fast. Total API usage was **2.59¢ including the pilot**. [Full comparison, source files, and code review](benchmarks/demos/checklist/README.md) · [Billing and grading evidence](benchmarks/demos/checklist/evidence.json)
+
+### Fixture benchmarks
+
 Fast v2.0.1 improved over v2.0.0 on both models in a **126-attempt follow-up**. On DeepSeek V4.1 Flash 1017 it passed **18/21**, up from **16/21** and ahead of no skill at **17/21**. On GPT-5.4 Mini it passed **15/21**, up from **14/21**, while no skill passed **18/21**. [Follow-up results and settings](benchmarks/results/2026-11-30-fast-followup.md)
 
 The v2.0.0 comparison ran **56 attempts** in OpenCode 2.3.0 using DeepSeek V4.1 Flash 1017. Deep passed **6 of 7** cases. Balance, Economy, original KQ, Caveman and no skill each passed **5**. Fast passed **4** and Ponytail passed **2**. This was one trial per case and condition. [Original results, usage and exact settings](benchmarks/results/README.md)
